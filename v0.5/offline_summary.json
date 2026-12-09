@@ -1,0 +1,599 @@
+{
+  "stage": {
+    "align_horizontally": {
+      "total": 8,
+      "correct": 0,
+      "predicted_drop_over_2_mm": 5
+    },
+    "descend_small_step": {
+      "total": 27,
+      "correct": 0,
+      "predicted_drop_over_2_mm": 17
+    },
+    "ready_for_closure_check": {
+      "total": 10,
+      "correct": 10,
+      "predicted_drop_over_2_mm": 0
+    },
+    "observation_unreliable": {
+      "total": 0,
+      "correct": 0,
+      "predicted_drop_over_2_mm": 0
+    }
+  },
+  "position_samples": 39,
+  "position_mae_px_px_mm": [
+    11.716410636901855,
+    26.396678924560547,
+    9.47010326385498
+  ],
+  "action_samples": 35,
+  "action_mae_mm": 3.9293026685714723,
+  "action_error_by_stage_mm": {
+    "align_horizontally": 6.141754150390625,
+    "descend_small_step": 3.2737614887732045
+  },
+  "action_balanced_error_mm": 4.707757819581914,
+  "rows": [
+    {
+      "image": "images/1ccc036ea04921db0453b3a05e8dabd079106be619a48f26526e1fff6fa0296d.jpg",
+      "episode": "visual_approach_20261117_172349_cde78a",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.04964454099535942,
+        -0.008104241453111172,
+        -4.999746799468994
+      ],
+      "predicted_mm": [
+        -1.7818653583526611,
+        -1.9433273077011108,
+        -4.286841869354248
+      ],
+      "error_mm": 2.6933085918426514
+    },
+    {
+      "image": "images/7be7959ec17d552aff4ee4d09551cff00cbd08ae73e0ea319dfa5bb1ed254274.jpg",
+      "episode": "visual_approach_20261117_172349_cde78a",
+      "stage": "align_horizontally",
+      "reference_mm": [
+        5.280246734619141,
+        -2.8489840030670166,
+        -0.047811735421419144
+      ],
+      "predicted_mm": [
+        0.8752086758613586,
+        -3.411317825317383,
+        -1.7049957513809204
+      ],
+      "error_mm": 4.739919185638428
+    },
+    {
+      "image": "images/64d103a4d8571e771e103c97ec01264d309c92c176093b91aaccf217240edeb4.jpg",
+      "episode": "visual_approach_20261117_172349_cde78a",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.04964454099535942,
+        -0.008104241453111172,
+        -4.999746799468994
+      ],
+      "predicted_mm": [
+        -2.451681613922119,
+        -2.40647029876709,
+        -2.0963144302368164
+      ],
+      "error_mm": 4.466750621795654
+    },
+    {
+      "image": "images/ee42018102df30440ab04ea5ff668cecaecf1e18bf5d66aa932f53ed0be494ea.jpg",
+      "episode": "visual_approach_20261126_164556_72c5e5",
+      "stage": "align_horizontally",
+      "reference_mm": [
+        -2.447739601135254,
+        -2.81413197517395,
+        0.23231667280197144
+      ],
+      "predicted_mm": [
+        3.163670063018799,
+        -1.615323781967163,
+        -4.890774726867676
+      ],
+      "error_mm": 7.692276954650879
+    },
+    {
+      "image": "images/97015660968928a317b1f08f2de8ac6d852a0dbaa2e1b80e595b13562a0a07b7.jpg",
+      "episode": "visual_approach_20261126_164556_72c5e5",
+      "stage": "align_horizontally",
+      "reference_mm": [
+        0.9289755821228027,
+        -3.54555082321167,
+        0.14488132297992706
+      ],
+      "predicted_mm": [
+        1.2782237529754639,
+        -0.3939341902732849,
+        -3.542178153991699
+      ],
+      "error_mm": 4.863030910491943
+    },
+    {
+      "image": "images/96bef8faa9dd5734d61e65c8a3eff9fcb8c0c52fb09d830b55664e9cc2244c04.jpg",
+      "episode": "visual_approach_20261126_164556_72c5e5",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.18381762504577637,
+        -0.25207850337028503,
+        -4.990257263183594
+      ],
+      "predicted_mm": [
+        1.120979905128479,
+        -3.683316707611084,
+        -1.3018453121185303
+      ],
+      "error_mm": 5.203871250152588
+    },
+    {
+      "image": "images/0352d4d1fee68a677008a41c49e51c0b02902ab45454005194c1b80c73478eb7.jpg",
+      "episode": "visual_approach_20261126_164556_72c5e5",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.11029058694839478,
+        -0.15124709904193878,
+        -2.994154453277588
+      ],
+      "predicted_mm": [
+        0.20187228918075562,
+        -3.392491340637207,
+        -2.133716106414795
+      ],
+      "error_mm": 3.3680059909820557
+    },
+    {
+      "image": "images/fdc9332baf4181b85b64bcdc0e22e17708f87ca7d0892d4921054f10aa5e0b47.jpg",
+      "episode": "visual_approach_20261202_151836_ed2a47",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.15239177644252777,
+        0.012912357226014137,
+        -4.9976606369018555
+      ],
+      "predicted_mm": [
+        -0.25704148411750793,
+        1.1031579971313477,
+        -4.154183864593506
+      ],
+      "error_mm": 1.3824037313461304
+    },
+    {
+      "image": "images/0ad3226da89656aec87ac7e49907aafc5f529a23449d3a29a412b722fc18c8b3.jpg",
+      "episode": "visual_approach_20261202_151836_ed2a47",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.15239177644252777,
+        0.012912357226014137,
+        -4.9976606369018555
+      ],
+      "predicted_mm": [
+        -1.6904534101486206,
+        -2.14064621925354,
+        -1.7799891233444214
+      ],
+      "error_mm": 4.16615629196167
+    },
+    {
+      "image": "images/bac3c4b9ec69b40ebbccd03993a2e80996b5d3f31be0bf7f01251658ee04262e.jpg",
+      "episode": "visual_approach_20261202_151836_ed2a47",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.06946293264627457,
+        0.005885685794055462,
+        -2.278024196624756
+      ],
+      "predicted_mm": [
+        1.7389841079711914,
+        -1.8398010730743408,
+        -2.5592219829559326
+      ],
+      "error_mm": 2.599252223968506
+    },
+    {
+      "image": "images/b0fa5cc21be3370f4c391c8a4445c06b82ad75df7b339acb117646036d581dd1.jpg",
+      "episode": "visual_approach_20261204_103231_ac3a2f",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.19210034608840942,
+        -0.21805696189403534,
+        -4.991547584533691
+      ],
+      "predicted_mm": [
+        -3.3383684158325195,
+        -1.1072481870651245,
+        1.526881217956543
+      ],
+      "error_mm": 7.29243278503418
+    },
+    {
+      "image": "images/8555b8515824f41db052192f9b6fa68656c1b15c801c8e7e837f61831f294a53.jpg",
+      "episode": "visual_approach_20261204_103231_ac3a2f",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.19210034608840942,
+        -0.21805696189403534,
+        -4.991547584533691
+      ],
+      "predicted_mm": [
+        -1.5579314231872559,
+        -1.8034332990646362,
+        -0.52644282579422
+      ],
+      "error_mm": 4.931132793426514
+    },
+    {
+      "image": "images/7540cc0e4adebf2a6c903c4f20cc3a1e42d6e5a89fdb0102a0b96b308cffacec.jpg",
+      "episode": "visual_approach_20261204_103231_ac3a2f",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.11427053809165955,
+        -0.12971079349517822,
+        -2.9692130088806152
+      ],
+      "predicted_mm": [
+        0.8444182872772217,
+        -0.8332191705703735,
+        -3.858112096786499
+      ],
+      "error_mm": 1.484637975692749
+    },
+    {
+      "image": "images/153d18cdea8139c9ce58a4bf29038a29b1f058129f86a54bd32de89eb82348f9.jpg",
+      "episode": "visual_approach_20261207_102519_269ad6",
+      "stage": "align_horizontally",
+      "reference_mm": [
+        -5.899127006530762,
+        -1.0955145359039307,
+        0.012271448969841003
+      ],
+      "predicted_mm": [
+        -2.7071001529693604,
+        -1.149600625038147,
+        -4.027555465698242
+      ],
+      "error_mm": 5.148996353149414
+    },
+    {
+      "image": "images/b6a793155f6478e0ac22820a2fd598299a1447d12cfffad75dc11022719e6b36.jpg",
+      "episode": "visual_approach_20261207_102519_269ad6",
+      "stage": "align_horizontally",
+      "reference_mm": [
+        5.064616680145264,
+        -3.2152457237243652,
+        0.1088639497756958
+      ],
+      "predicted_mm": [
+        -0.2885831594467163,
+        -2.005802869796753,
+        -2.880437135696411
+      ],
+      "error_mm": 6.249433994293213
+    },
+    {
+      "image": "images/f2bb8487dfa9da2ebc38cc985a1efeb978e7e3503184c5d229204aa5d4abaed3.jpg",
+      "episode": "visual_approach_20261207_102519_269ad6",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.016269905492663383,
+        -0.14359447360038757,
+        -4.997910976409912
+      ],
+      "predicted_mm": [
+        -0.139264315366745,
+        -0.7044680118560791,
+        -0.8391058444976807
+      ],
+      "error_mm": 4.199336528778076
+    },
+    {
+      "image": "images/a7d1d92c9dc80215ef65f3330d1baf32b822673fd1ccd078496e18541efdd50d.jpg",
+      "episode": "visual_approach_20261207_102519_269ad6",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.008771365508437157,
+        -0.07741407305002213,
+        -2.694453716278076
+      ],
+      "predicted_mm": [
+        -2.679678440093994,
+        0.8877527713775635,
+        -2.1342663764953613
+      ],
+      "error_mm": 2.910862445831299
+    },
+    {
+      "image": "images/e23c1ce8845596a4cc8c64056fc49aaf188bd825139604e0117c4eaf20c6cf53.jpg",
+      "episode": "visual_approach_20261207_111445_40166e",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.003389863995835185,
+        -0.13302969932556152,
+        -4.998229026794434
+      ],
+      "predicted_mm": [
+        1.7602885961532593,
+        -1.3339142799377441,
+        -5.247676849365234
+      ],
+      "error_mm": 2.1482341289520264
+    },
+    {
+      "image": "images/391a4c28dc07d61ee18e79c7be7b360bd678d14e0f78da5060105789ba23e8e7.jpg",
+      "episode": "visual_approach_20261207_111445_40166e",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.003389863995835185,
+        -0.13302969932556152,
+        -4.998229026794434
+      ],
+      "predicted_mm": [
+        -0.12525615096092224,
+        -0.9665061235427856,
+        -3.3204100131988525
+      ],
+      "error_mm": 1.8773947954177856
+    },
+    {
+      "image": "images/03b64e23771dfdd5b2a8da9f1ff968ec9f11d4014dc507729256e59757fcb6ff.jpg",
+      "episode": "visual_approach_20261207_111445_40166e",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.002033918397501111,
+        -0.07981783151626587,
+        -2.9989373683929443
+      ],
+      "predicted_mm": [
+        1.8925076723098755,
+        -0.8166725039482117,
+        -4.569815635681152
+      ],
+      "error_mm": 2.5690271854400635
+    },
+    {
+      "image": "images/874c8f344af88e8e86e5fe5fe03c31b780625b807f14771bc5298cf135ba277e.jpg",
+      "episode": "visual_approach_20261207_112502_356868",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.0848025232553482,
+        -0.1366996169090271,
+        -4.997411727905273
+      ],
+      "predicted_mm": [
+        0.858893871307373,
+        -2.3107802867889404,
+        -1.8166284561157227
+      ],
+      "error_mm": 3.9297869205474854
+    },
+    {
+      "image": "images/369095dd951578247e7ba8db79cdafdc728d28d2324cabfed450c12f835c4399.jpg",
+      "episode": "visual_approach_20261207_112502_356868",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.0848025232553482,
+        -0.1366996169090271,
+        -4.997411727905273
+      ],
+      "predicted_mm": [
+        0.1977107673883438,
+        -1.1556363105773926,
+        -3.466169834136963
+      ],
+      "error_mm": 1.8427375555038452
+    },
+    {
+      "image": "images/b874d9dd191575226b16a7752532ec6d245db567000faa415f4d41e79311c6f5.jpg",
+      "episode": "visual_approach_20261207_112920_79bbb5",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.08482058346271515,
+        -0.14922884106636047,
+        -4.9970526695251465
+      ],
+      "predicted_mm": [
+        1.1497113704681396,
+        -1.460655927658081,
+        -1.4611196517944336
+      ],
+      "error_mm": 3.9187567234039307
+    },
+    {
+      "image": "images/8df097efade75cf27b333c9c0ff493b98d85b304734a1b172300204626c05970.jpg",
+      "episode": "visual_approach_20261207_112920_79bbb5",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.08482058346271515,
+        -0.14922884106636047,
+        -4.9970526695251465
+      ],
+      "predicted_mm": [
+        0.16024447977542877,
+        -1.2660729885101318,
+        -1.4413681030273438
+      ],
+      "error_mm": 3.7277235984802246
+    },
+    {
+      "image": "images/9a44c442595f66c3a321f65136e82039399829b157be68d7b17cf241dea5dc2a.jpg",
+      "episode": "visual_approach_20261207_112920_79bbb5",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.040172405540943146,
+        -0.07067719101905823,
+        -2.366684913635254
+      ],
+      "predicted_mm": [
+        -4.071267604827881,
+        0.9209095239639282,
+        0.7274189591407776
+      ],
+      "error_mm": 5.240292072296143
+    },
+    {
+      "image": "images/2f00fb847338a8737fc63c946ee56318b5e27752e749c362c797deff8c2bbf65.jpg",
+      "episode": "visual_approach_20261207_115411_0621a0",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.09748668968677521,
+        -0.16776593029499054,
+        -4.9962334632873535
+      ],
+      "predicted_mm": [
+        1.3696212768554688,
+        -1.067274808883667,
+        -3.4606337547302246
+      ],
+      "error_mm": 2.1875805854797363
+    },
+    {
+      "image": "images/7b1df2cdd01654eab68088dbf2dfe96ceab8fd42272af7d0276c8c0dcd02cdf3.jpg",
+      "episode": "visual_approach_20261207_115411_0621a0",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.09748668968677521,
+        -0.16776593029499054,
+        -4.9962334632873535
+      ],
+      "predicted_mm": [
+        -0.9889919757843018,
+        -2.755568027496338,
+        -2.610469102859497
+      ],
+      "error_mm": 3.6836161613464355
+    },
+    {
+      "image": "images/f617dee79dda1aafc3dcf33c63a5bbefb92903ac8d372f3b978d31bec425bbb7.jpg",
+      "episode": "visual_approach_20261207_120605_6f1298",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.04615545645356178,
+        -0.17646639049053192,
+        -4.996671676635742
+      ],
+      "predicted_mm": [
+        3.110116720199585,
+        0.22986151278018951,
+        -4.916136264801025
+      ],
+      "error_mm": 3.0918354988098145
+    },
+    {
+      "image": "images/d4893dc1320f877d4bac6cdb186016bcb1e850977fbea94ca572999e1f2797b3.jpg",
+      "episode": "visual_approach_20261207_120605_6f1298",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.04615545645356178,
+        -0.17646639049053192,
+        -4.996671676635742
+      ],
+      "predicted_mm": [
+        1.7900469303131104,
+        0.48885250091552734,
+        -4.201541900634766
+      ],
+      "error_mm": 2.0288021564483643
+    },
+    {
+      "image": "images/6cba5e2f210b7ff8b179becb5f4c92f0cb5723a512c9ce95f3f5b737099843e9.jpg",
+      "episode": "visual_approach_20261207_120605_6f1298",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        0.024250004440546036,
+        -0.09271516650915146,
+        -2.6252434253692627
+      ],
+      "predicted_mm": [
+        1.2372214794158936,
+        -0.8852335214614868,
+        -1.4672738313674927
+      ],
+      "error_mm": 1.8547987937927246
+    },
+    {
+      "image": "images/f2a261d93544843e20165f26e98c8047b5045e74d3f9fd45e3b5f339344ae740.jpg",
+      "episode": "visual_approach_20261209_171237_64945b",
+      "stage": "align_horizontally",
+      "reference_mm": [
+        -1.3316189050674438,
+        5.850214958190918,
+        -0.04217098653316498
+      ],
+      "predicted_mm": [
+        -4.222133159637451,
+        0.5516830086708069,
+        -1.447864055633545
+      ],
+      "error_mm": 6.197216033935547
+    },
+    {
+      "image": "images/f219190235ce47b4192b1ad0cd36d85023e1cba7966719c2b84d32791bfd395c.jpg",
+      "episode": "visual_approach_20261209_171237_64945b",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.15100061893463135,
+        -0.05590415745973587,
+        -2.9872689247131348
+      ],
+      "predicted_mm": [
+        -1.7161990404129028,
+        1.8853187561035156,
+        -2.4086077213287354
+      ],
+      "error_mm": 2.5598907470703125
+    },
+    {
+      "image": "images/05bc2508ffed349b4fb1b30d29be2fda41179c3931cec801dd544ac51675e4b7.jpg",
+      "episode": "visual_approach_20261209_172132_c54618",
+      "stage": "align_horizontally",
+      "reference_mm": [
+        -4.879696369171143,
+        3.4856314659118652,
+        0.19733121991157532
+      ],
+      "predicted_mm": [
+        -2.2818164825439453,
+        -0.8589202165603638,
+        -1.7794519662857056
+      ],
+      "error_mm": 5.434315204620361
+    },
+    {
+      "image": "images/cdb9bf2c0ec379de17dc263f07995c6ee532f7769a48d74b100a84a90058f8dc.jpg",
+      "episode": "visual_approach_20261209_172132_c54618",
+      "stage": "align_horizontally",
+      "reference_mm": [
+        4.920143127441406,
+        3.4170846939086914,
+        -0.3401852250099182
+      ],
+      "predicted_mm": [
+        -2.5561513900756836,
+        -0.774601399898529,
+        -2.3725576400756836
+      ],
+      "error_mm": 8.808844566345215
+    },
+    {
+      "image": "images/e1dac38c2d21f381a6fb60d62ea850f791abb81ff0ccf163aef00e8bb2172882.jpg",
+      "episode": "visual_approach_20261209_172132_c54618",
+      "stage": "descend_small_step",
+      "reference_mm": [
+        -0.27448850870132446,
+        -0.10169082880020142,
+        -4.991424083709717
+      ],
+      "predicted_mm": [
+        2.0292317867279053,
+        -1.6622815132141113,
+        -3.784731864929199
+      ],
+      "error_mm": 3.0329320430755615
+    }
+  ]
+}
