@@ -1,0 +1,2 @@
+E:\medicine_vla\models\latest\smolvla-medarm
+E:\medicine_vla\models\smolvlm2-4cde9d2
