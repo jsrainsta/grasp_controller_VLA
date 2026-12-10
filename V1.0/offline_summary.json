@@ -1,0 +1,613 @@
+{
+  "version": "V1.0",
+  "base": "E:\\medicine_vla\\training\\v0.5_20261210_002215",
+  "backbone": "E:\\medicine_vla\\models\\smolvlm2-4cde9d2",
+  "base_weights_sha256": "fdd4e91e8dccf0d0c65825f5a93a119c3a99ce501f519779cfb821da1df0802b",
+  "targets": [
+    "med_003",
+    "erythromycin",
+    "hydrocortisone_butyrate",
+    "omeprazole"
+  ],
+  "fine_stages": [
+    "align_horizontally",
+    "descend_small_step",
+    "ready_for_closure_check",
+    "observation_unreliable"
+  ],
+  "metrics": {
+    "close": {
+      "counts": {
+        "train": 33,
+        "val": 8,
+        "test": 9
+      },
+      "validation": {
+        "mean_error": 0.02338959671355667,
+        "mean_absolute_axes": [
+          0.02338959671355667
+        ]
+      },
+      "test": {
+        "mean_error": 0.037060708039739945,
+        "mean_absolute_axes": [
+          0.037060708039739945
+        ]
+      },
+      "test_constant_by_target": {
+        "mean_error": 0.0,
+        "mean_absolute_axes": [
+          0.0
+        ]
+      },
+      "vision_weight": 0.0,
+      "ridge": 0.005,
+      "target_counts": {
+        "train": {
+          "med_003": 28,
+          "hydrocortisone_butyrate": 3,
+          "erythromycin": 2
+        },
+        "val": {
+          "med_003": 5,
+          "hydrocortisone_butyrate": 1,
+          "erythromycin": 2
+        },
+        "test": {
+          "med_003": 1,
+          "erythromycin": 8
+        }
+      }
+    },
+    "fine_stage": {
+      "counts": {
+        "train": 165,
+        "val": 25,
+        "test": 45
+      },
+      "validation": {
+        "accuracy": 0.76,
+        "balanced_accuracy": 0.7041666666666666,
+        "confusion": [
+          [
+            2,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            13,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.6888888888888889,
+        "balanced_accuracy": 0.6092592592592593,
+        "confusion": [
+          [
+            2,
+            6,
+            0,
+            0
+          ],
+          [
+            4,
+            21,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "test_constant_by_target": {
+        "accuracy": 0.6,
+        "balanced_accuracy": 0.3333333333333333,
+        "confusion": [
+          [
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "vision_weight": 0.35,
+      "ridge": 0.05,
+      "target_counts": {
+        "train": {
+          "med_003": 142,
+          "erythromycin": 10,
+          "hydrocortisone_butyrate": 13
+        },
+        "val": {
+          "med_003": 17,
+          "erythromycin": 8
+        },
+        "test": {
+          "med_003": 12,
+          "hydrocortisone_butyrate": 3,
+          "erythromycin": 30
+        }
+      },
+      "label_counts": {
+        "train": {
+          "0": 38,
+          "1": 93,
+          "2": 30,
+          "3": 4
+        },
+        "val": {
+          "1": 16,
+          "0": 4,
+          "2": 5
+        },
+        "test": {
+          "1": 27,
+          "0": 8,
+          "2": 10
+        }
+      }
+    },
+    "fine_xyz": {
+      "counts": {
+        "train": 131,
+        "val": 20,
+        "test": 35
+      },
+      "validation": {
+        "mean_error": 2.2722808006997863,
+        "mean_absolute_axes": [
+          1.1286470669419773,
+          0.8421654660398401,
+          1.5959681994134998
+        ],
+        "z_direction_correct": 16,
+        "z_direction_samples": 16
+      },
+      "test": {
+        "mean_error": 2.3929012833349645,
+        "mean_absolute_axes": [
+          1.0968027513620613,
+          0.8912773419984692,
+          1.653438615068565
+        ],
+        "z_direction_correct": 28,
+        "z_direction_samples": 28
+      },
+      "test_constant_by_target": {
+        "mean_error": 2.347049171600446,
+        "mean_absolute_axes": [
+          1.0298542512645295,
+          0.7937331294416681,
+          1.6657780364594508
+        ],
+        "z_direction_correct": 28,
+        "z_direction_samples": 28
+      },
+      "vision_weight": 1.0,
+      "ridge": 0.35,
+      "target_counts": {
+        "train": {
+          "med_003": 114,
+          "erythromycin": 7,
+          "hydrocortisone_butyrate": 10
+        },
+        "val": {
+          "med_003": 14,
+          "erythromycin": 6
+        },
+        "test": {
+          "med_003": 10,
+          "hydrocortisone_butyrate": 3,
+          "erythromycin": 22
+        }
+      },
+      "horizontal_only_test": {
+        "samples": 8,
+        "predicts_descent_over_2_mm": 8
+      }
+    },
+    "hover": {
+      "counts": {
+        "train": 68,
+        "val": 13,
+        "test": 16
+      },
+      "validation": {
+        "mean_error": 17.942920050601707,
+        "mean_absolute_axes": [
+          5.018163653015138,
+          15.387195093665797,
+          2.81316361839037,
+          0.9750624535618312
+        ]
+      },
+      "test": {
+        "mean_error": 14.89874771093173,
+        "mean_absolute_axes": [
+          4.731650911999745,
+          11.608373250013852,
+          2.584291869491524,
+          0.5917623193929678
+        ]
+      },
+      "test_constant_by_target": {
+        "mean_error": 23.871610344923745,
+        "mean_absolute_axes": [
+          9.90061650196781,
+          16.469371684309724,
+          5.1795035810857115,
+          0.8774999999999937
+        ]
+      },
+      "vision_weight": 0.7,
+      "ridge": 0.005,
+      "target_counts": {
+        "train": {
+          "med_003": 55,
+          "erythromycin": 8,
+          "hydrocortisone_butyrate": 5
+        },
+        "val": {
+          "med_003": 8,
+          "hydrocortisone_butyrate": 1,
+          "erythromycin": 4
+        },
+        "test": {
+          "med_003": 7,
+          "hydrocortisone_butyrate": 2,
+          "erythromycin": 7
+        }
+      }
+    },
+    "lift": {
+      "counts": {
+        "train": 26,
+        "val": 8,
+        "test": 9
+      },
+      "validation": {
+        "mean_error": 0.5976968985273332,
+        "mean_absolute_axes": [
+          0.3553182347114364,
+          0.3877421420428298,
+          0.1932159181906421
+        ]
+      },
+      "test": {
+        "mean_error": 1.0006946926893612,
+        "mean_absolute_axes": [
+          0.8064842610128312,
+          0.37176086592851704,
+          0.3543580057793234
+        ]
+      },
+      "test_constant_by_target": {
+        "mean_error": 1.0085198615161741,
+        "mean_absolute_axes": [
+          0.8110609557332695,
+          0.32349608038197786,
+          0.3989930333086136
+        ]
+      },
+      "vision_weight": 0.35,
+      "ridge": 0.005,
+      "target_counts": {
+        "train": {
+          "med_003": 23,
+          "hydrocortisone_butyrate": 1,
+          "erythromycin": 2
+        },
+        "val": {
+          "med_003": 5,
+          "hydrocortisone_butyrate": 1,
+          "erythromycin": 2
+        },
+        "test": {
+          "med_003": 1,
+          "erythromycin": 8
+        }
+      }
+    },
+    "target": {
+      "counts": {
+        "train": 236,
+        "val": 32,
+        "test": 30
+      },
+      "validation": {
+        "mean_center_error_px": 25.89711523364106,
+        "mean_iou": 0.7556788581217947,
+        "center_inside": 30
+      },
+      "test": {
+        "mean_center_error_px": 21.150945419558592,
+        "mean_iou": 0.7887270731890208,
+        "center_inside": 28
+      },
+      "test_constant_by_target": {
+        "mean_center_error_px": 68.30391092392138,
+        "mean_iou": 0.5296064236346957,
+        "center_inside": 24
+      },
+      "vision_weight": 1.0,
+      "ridge": 0.005,
+      "target_counts": {
+        "train": {
+          "med_003": 166,
+          "erythromycin": 51,
+          "hydrocortisone_butyrate": 19
+        },
+        "val": {
+          "med_003": 24,
+          "erythromycin": 7,
+          "hydrocortisone_butyrate": 1
+        },
+        "test": {
+          "med_003": 15,
+          "erythromycin": 12,
+          "hydrocortisone_butyrate": 3
+        }
+      },
+      "multiple_detections_test": {
+        "samples": 6,
+        "center_in_target_only": 4
+      }
+    },
+    "verify": {
+      "counts": {
+        "train": 15,
+        "val": 1,
+        "test": 4
+      },
+      "validation": {
+        "accuracy": 0.0,
+        "balanced_accuracy": 0.0,
+        "confusion": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "test": {
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "confusion": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "test_constant_by_target": {
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "confusion": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "vision_weight": 0.0,
+      "ridge": 0.005,
+      "target_counts": {
+        "train": {
+          "med_003": 13,
+          "erythromycin": 2
+        },
+        "val": {
+          "erythromycin": 1
+        },
+        "test": {
+          "erythromycin": 4
+        }
+      },
+      "label_counts": {
+        "train": {
+          "1": 12,
+          "0": 3
+        },
+        "val": {
+          "1": 1
+        },
+        "test": {
+          "1": 2,
+          "0": 2
+        }
+      }
+    },
+    "fine_horizontal": {
+      "counts": {
+        "train": 38,
+        "val": 4,
+        "test": 8
+      },
+      "validation": {
+        "mean_error": 3.670101133473475,
+        "mean_absolute_axes": [
+          2.356356734020597,
+          2.1454654999290392,
+          0.10184619330359408
+        ],
+        "z_direction_correct": 0,
+        "z_direction_samples": 0
+      },
+      "test": {
+        "mean_error": 3.7756503045612275,
+        "mean_absolute_axes": [
+          2.520422475211693,
+          2.3338206778989994,
+          0.10481445904678968
+        ],
+        "z_direction_correct": 0,
+        "z_direction_samples": 1
+      },
+      "test_constant_by_target": {
+        "mean_error": 5.707960816060522,
+        "mean_absolute_axes": [
+          3.8440204309085093,
+          3.100271033800393,
+          0.14526228060505395
+        ],
+        "z_direction_correct": 1,
+        "z_direction_samples": 1
+      },
+      "vision_weight": 0.35,
+      "ridge": 0.005,
+      "target_counts": {
+        "train": {
+          "med_003": 36,
+          "hydrocortisone_butyrate": 2
+        },
+        "val": {
+          "med_003": 3,
+          "erythromycin": 1
+        },
+        "test": {
+          "med_003": 3,
+          "erythromycin": 5
+        }
+      },
+      "horizontal_only_test": {
+        "samples": 8,
+        "predicts_descent_over_2_mm": 0
+      }
+    },
+    "fine_descent": {
+      "counts": {
+        "train": 93,
+        "val": 16,
+        "test": 27
+      },
+      "validation": {
+        "mean_error": 0.40386715879173185,
+        "mean_absolute_axes": [
+          0.07572278350339473,
+          0.05428417856043605,
+          0.36060814283146014
+        ],
+        "z_direction_correct": 16,
+        "z_direction_samples": 16
+      },
+      "test": {
+        "mean_error": 0.7833513611916368,
+        "mean_absolute_axes": [
+          0.15798851271134923,
+          0.06684180217501921,
+          0.723514884194704
+        ],
+        "z_direction_correct": 27,
+        "z_direction_samples": 27
+      },
+      "test_constant_by_target": {
+        "mean_error": 0.8419456892422899,
+        "mean_absolute_axes": [
+          0.2034189353307148,
+          0.0642101397024903,
+          0.6709060576608762
+        ],
+        "z_direction_correct": 27,
+        "z_direction_samples": 27
+      },
+      "vision_weight": 0.7,
+      "ridge": 0.35,
+      "target_counts": {
+        "train": {
+          "med_003": 78,
+          "erythromycin": 7,
+          "hydrocortisone_butyrate": 8
+        },
+        "val": {
+          "med_003": 11,
+          "erythromycin": 5
+        },
+        "test": {
+          "med_003": 7,
+          "hydrocortisone_butyrate": 3,
+          "erythromycin": 17
+        }
+      },
+      "horizontal_only_test": {
+        "samples": 0,
+        "predicts_descent_over_2_mm": 0
+      }
+    },
+    "fine": {
+      "movement_predictions": 33,
+      "samples": 35,
+      "movement_metrics": {
+        "mean_error": 2.5120189405578066,
+        "mean_absolute_axes": [
+          1.310754453775512,
+          0.8544433428883808,
+          1.724393441928308
+        ],
+        "z_direction_correct": 22,
+        "z_direction_samples": 26
+      },
+      "horizontal_only_samples": 8,
+      "horizontal_predicts_descent_over_2_mm": 6
+    }
+  },
+  "peak_cuda_allocated_mib": 1537.43408203125,
+  "image_count": 561,
+  "for_motion": false
+}
