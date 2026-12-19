@@ -1,0 +1,2757 @@
+{
+  "epoch": 60,
+  "history": [
+    {
+      "epoch": 5,
+      "count": 32,
+      "center": 16,
+      "unique": 16,
+      "iou": 0.3620295207537765,
+      "median_error_px": 130.06049006918715,
+      "iou50": 16,
+      "iou75": 7
+    },
+    {
+      "epoch": 10,
+      "count": 32,
+      "center": 16,
+      "unique": 16,
+      "iou": 0.33476434198920546,
+      "median_error_px": 164.5730670584578,
+      "iou50": 15,
+      "iou75": 5
+    },
+    {
+      "epoch": 15,
+      "count": 32,
+      "center": 18,
+      "unique": 18,
+      "iou": 0.24971745065259074,
+      "median_error_px": 54.071361888603086,
+      "iou50": 4,
+      "iou75": 0
+    },
+    {
+      "epoch": 20,
+      "count": 32,
+      "center": 24,
+      "unique": 24,
+      "iou": 0.289335287214579,
+      "median_error_px": 60.154147549249046,
+      "iou50": 9,
+      "iou75": 0
+    },
+    {
+      "epoch": 25,
+      "count": 32,
+      "center": 27,
+      "unique": 27,
+      "iou": 0.32663591940252046,
+      "median_error_px": 41.5447951811156,
+      "iou50": 7,
+      "iou75": 0
+    },
+    {
+      "epoch": 30,
+      "count": 32,
+      "center": 26,
+      "unique": 26,
+      "iou": 0.29722967101553144,
+      "median_error_px": 50.7917018204866,
+      "iou50": 4,
+      "iou75": 0
+    },
+    {
+      "epoch": 35,
+      "count": 32,
+      "center": 27,
+      "unique": 27,
+      "iou": 0.3950588347478199,
+      "median_error_px": 45.22513966493373,
+      "iou50": 13,
+      "iou75": 1
+    },
+    {
+      "epoch": 40,
+      "count": 32,
+      "center": 27,
+      "unique": 27,
+      "iou": 0.4199134933857316,
+      "median_error_px": 45.59357102703751,
+      "iou50": 13,
+      "iou75": 1
+    },
+    {
+      "epoch": 45,
+      "count": 32,
+      "center": 25,
+      "unique": 25,
+      "iou": 0.3656367640379911,
+      "median_error_px": 44.100673683772825,
+      "iou50": 12,
+      "iou75": 1
+    },
+    {
+      "epoch": 50,
+      "count": 32,
+      "center": 26,
+      "unique": 26,
+      "iou": 0.4240043019529253,
+      "median_error_px": 36.429992747967404,
+      "iou50": 12,
+      "iou75": 2
+    },
+    {
+      "epoch": 55,
+      "count": 32,
+      "center": 25,
+      "unique": 25,
+      "iou": 0.39593096270790173,
+      "median_error_px": 37.36680842817103,
+      "iou50": 12,
+      "iou75": 2
+    },
+    {
+      "epoch": 60,
+      "count": 32,
+      "center": 28,
+      "unique": 28,
+      "iou": 0.48236508772388276,
+      "median_error_px": 39.542466508987204,
+      "iou50": 17,
+      "iou75": 2
+    }
+  ],
+  "summary": {
+    "all": {
+      "v11": {
+        "count": 65,
+        "center": 49,
+        "unique": 49,
+        "iou": 0.5712626170782574,
+        "median_error_px": 26.570458851774788,
+        "iou50": 44,
+        "iou75": 28
+      },
+      "v12": {
+        "count": 65,
+        "center": 51,
+        "unique": 51,
+        "iou": 0.555454706787113,
+        "median_error_px": 20.15364572131256,
+        "iou50": 47,
+        "iou75": 26
+      }
+    },
+    "multi": {
+      "v11": {
+        "count": 38,
+        "center": 22,
+        "unique": 22,
+        "iou": 0.4059764834174911,
+        "median_error_px": 70.9051210358158,
+        "iou50": 17,
+        "iou75": 10
+      },
+      "v12": {
+        "count": 38,
+        "center": 24,
+        "unique": 24,
+        "iou": 0.41490833998413307,
+        "median_error_px": 30.076141712819677,
+        "iou50": 22,
+        "iou75": 7
+      }
+    },
+    "common": {
+      "v11": {
+        "count": 30,
+        "center": 29,
+        "unique": 29,
+        "iou": 0.7662125616388483,
+        "median_error_px": 16.526660515291617,
+        "iou50": 29,
+        "iou75": 19
+      },
+      "v12": {
+        "count": 30,
+        "center": 28,
+        "unique": 28,
+        "iou": 0.688578739421626,
+        "median_error_px": 17.80926711771579,
+        "iou50": 25,
+        "iou75": 18
+      }
+    }
+  },
+  "rows": [
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261110\\photo_20261110_095840_052169_seq46_44f0a68b.jpg",
+      "target": "med_003",
+      "ref": [
+        41.78498840332031,
+        63.75200653076172,
+        176.72938537597656,
+        352.3660888671875
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          44.4867467880249,
+          71.24807596206665,
+          205.42543411254883,
+          393.7775230407715
+        ],
+        "iou": 0.6925634298019342,
+        "error": 29.05927649171227,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          53.42329978942871,
+          79.35749530792236,
+          203.31771850585938,
+          372.31475830078125
+        ],
+        "iou": 0.6842770881820158,
+        "error": 26.1025598219184,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261111\\photo_20261111_130625_234186_seq56_7b10d30b.jpg",
+      "target": "med_003",
+      "ref": [
+        231.6380157470703,
+        57.95769119262695,
+        354.8606262207031,
+        349.3178405761719
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          228.56525421142578,
+          54.98690485954285,
+          343.2693099975586,
+          350.59361457824707
+        ],
+        "iou": 0.872343173025435,
+        "error": 7.380857729933634,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          229.75408554077148,
+          63.75030040740967,
+          357.5724792480469,
+          363.0545139312744
+        ],
+        "iou": 0.9029522423049702,
+        "error": 9.77341206912958,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261111\\photo_20261111_133736_434239_seq63_74a4e8e0.jpg",
+      "target": "med_003",
+      "ref": [
+        274.98443603515625,
+        40.417564392089844,
+        390.64605712890625,
+        317.54400634765625
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          274.9337387084961,
+          40.753397941589355,
+          395.39005279541016,
+          320.8827209472656
+        ],
+        "iou": 0.9476606353139837,
+        "error": 2.9803252090543593,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          281.39305114746094,
+          37.722086906433105,
+          404.59136962890625,
+          316.2528991699219
+        ],
+        "iou": 0.83175610934584,
+        "error": 10.370333004842761,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261112\\photo_20261112_083542_538409_seq25_e6866719.jpg",
+      "target": "med_003",
+      "ref": [
+        275.88128662109375,
+        35.63512420654297,
+        385.5810546875,
+        266.04052734375
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          265.3821563720703,
+          22.380418181419373,
+          371.65008544921875,
+          263.77758979797363
+        ],
+        "iou": 0.7513576584103827,
+        "error": 14.470893398068911,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          261.5969467163086,
+          48.171629905700684,
+          379.8502731323242,
+          280.3260040283203
+        ],
+        "iou": 0.7531246670011246,
+        "error": 16.73337851458878,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261112\\photo_20261112_093820_810959_seq73_d48d854f.jpg",
+      "target": "med_003",
+      "ref": [
+        281.4035949707031,
+        4.611137390136719,
+        391.4651794433594,
+        236.5252227783203
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          269.73058700561523,
+          15.54548978805542,
+          370.9005355834961,
+          232.4315071105957
+        ],
+        "iou": 0.6918398458609678,
+        "error": 16.477716058826676,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          279.9952697753906,
+          6.5778350830078125,
+          385.04161834716797,
+          225.17229080200195
+        ],
+        "iou": 0.8769780757460164,
+        "error": 6.112279380615869,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261112\\photo_20261112_094935_885547_seq85_ef5c58eb.jpg",
+      "target": "med_003",
+      "ref": [
+        280.416259765625,
+        2.411151170730591,
+        389.5090026855469,
+        231.59664916992188
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          283.50847244262695,
+          10.492212474346161,
+          395.41271209716797,
+          238.09069633483887
+        ],
+        "iou": 0.8669355133952317,
+        "error": 8.563883480846549,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          276.82079315185547,
+          23.90247344970703,
+          386.5276336669922,
+          242.94988632202148
+        ],
+        "iou": 0.8164071266428451,
+        "error": 16.74828238324826,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261112\\photo_20261112_095006_821222_seq86_f943f04a.jpg",
+      "target": "med_003",
+      "ref": [
+        280.3791198730469,
+        2.0743408203125,
+        389.50201416015625,
+        232.26210021972656
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          286.2614059448242,
+          11.007641851902008,
+          398.56666564941406,
+          232.35285758972168
+        ],
+        "iou": 0.8418216593286739,
+        "error": 8.729899376405974,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          279.2832946777344,
+          24.223437309265137,
+          386.5215301513672,
+          247.63272285461426
+        ],
+        "iou": 0.8179917270782018,
+        "error": 18.870251852183326,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261117\\photo_20261117_082353_154245_seq69_2d27571d.jpg",
+      "target": "med_003",
+      "ref": [
+        329.549560546875,
+        104.4900131225586,
+        487.0735778808594,
+        454.9942932128906
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          345.5094909667969,
+          111.66295766830444,
+          508.06461334228516,
+          453.7636184692383
+        ],
+        "iou": 0.7761844653170601,
+        "error": 18.71285954875277,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          346.3391876220703,
+          106.15990161895752,
+          491.1811065673828,
+          439.48047637939453
+        ],
+        "iou": 0.8290568721859806,
+        "error": 12.533410058043033,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261117\\photo_20261117_092331_008042_seq129_abf78c6e.jpg",
+      "target": "med_003",
+      "ref": [
+        333.8463439941406,
+        79.86033630371094,
+        482.8193664550781,
+        423.9229431152344
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          326.6645812988281,
+          81.60367012023926,
+          491.1006546020508,
+          426.2622356414795
+        ],
+        "iou": 0.8957095412944888,
+        "error": 2.1140478987925087,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          350.1113510131836,
+          85.37678718566895,
+          475.80577850341797,
+          412.0692443847656
+        ],
+        "iou": 0.8011429717091273,
+        "error": 5.606903446952433,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261123\\photo_20261123_121849_782887_seq4_6492f416.jpg",
+      "target": "med_003",
+      "ref": [
+        262.363525390625,
+        102.11943817138672,
+        400.3112487792969,
+        429.4984130859375
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          267.1295738220215,
+          98.6518406867981,
+          407.98816680908203,
+          428.27253341674805
+        ],
+        "iou": 0.9020660468707686,
+        "error": 6.649363543737248,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          254.46565628051758,
+          117.98173427581787,
+          389.7224426269531,
+          420.82128524780273
+        ],
+        "iou": 0.811081119953825,
+        "error": 9.916952723421605,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261124\\photo_20261124_075655_927395_seq62_cce6bccd.jpg",
+      "target": "med_003",
+      "ref": [
+        278.0099792480469,
+        56.90200424194336,
+        380.14404296875,
+        262.671630859375
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          261.8357276916504,
+          39.87010717391968,
+          384.3975067138672,
+          245.86772918701172
+        ],
+        "iou": 0.7157714839558472,
+        "error": 17.937157372626782,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          282.31658935546875,
+          43.64400386810303,
+          395.64613342285156,
+          255.80698013305664
+        ],
+        "iou": 0.7600314854981873,
+        "error": 14.118301112694267,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261125\\photo_20261125_085852_505229_seq12_0d461afe.jpg",
+      "target": "med_003",
+      "ref": [
+        308.6294860839844,
+        38.53506851196289,
+        442.2288818359375,
+        351.37579345703125
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          321.8210220336914,
+          35.59201240539551,
+          467.5381851196289,
+          353.5396099090576
+        ],
+        "iou": 0.746542192318531,
+        "error": 19.254362077950034,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          322.2185516357422,
+          43.11829090118408,
+          453.48365783691406,
+          342.2130489349365
+        ],
+        "iou": 0.7948008815118066,
+        "error": 12.631196361220596,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261125\\photo_20261125_090059_401576_seq14_bf0d173b.jpg",
+      "target": "med_003",
+      "ref": [
+        311.6382751464844,
+        47.28540802001953,
+        449.9766845703125,
+        361.7178955078125
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          310.9929847717285,
+          39.2352819442749,
+          442.5900650024414,
+          362.5975227355957
+        ],
+        "iou": 0.9175369240500967,
+        "error": 5.383484723092605,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          310.9216117858887,
+          57.94512748718262,
+          428.62525939941406,
+          354.22533988952637
+        ],
+        "iou": 0.7929671203358136,
+        "error": 11.147101173393649,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261126\\photo_20261126_084528_666501_seq6_415d4a14.jpg",
+      "target": "med_003",
+      "ref": [
+        386.89495849609375,
+        33.43357849121094,
+        537.93115234375,
+        335.9762878417969
+      ],
+      "count": 1,
+      "source": "historical_target",
+      "common": true,
+      "v11": {
+        "box": [
+          388.94031524658203,
+          22.08152711391449,
+          552.8602981567383,
+          316.58952713012695
+        ],
+        "iou": 0.8147005525591713,
+        "error": 17.55710900118708,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          384.8973083496094,
+          61.14920139312744,
+          527.7874755859375,
+          348.62680435180664
+        ],
+        "iou": 0.8058238777225916,
+        "error": 21.076272381638496,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261129\\photo_20261129_073952_976232_seq37_b17da00b.jpg",
+      "target": "med_003",
+      "ref": [
+        452.5126037597656,
+        29.34946060180664,
+        639.4411010742188,
+        395.1712341308594
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          324.70882415771484,
+          55.94552993774414,
+          471.1196517944336,
+          426.3408851623535
+        ],
+        "iou": 0.05427314185411884,
+        "error": 150.8534302144701,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          462.3858642578125,
+          68.6797285079956,
+          606.0371017456055,
+          365.2749824523926
+        ],
+        "iou": 0.6230580379983197,
+        "error": 12.675728106279053,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261129\\photo_20261129_073952_976232_seq37_b17da00b.jpg",
+      "target": "erythromycin",
+      "ref": [
+        236.16136169433594,
+        54.57881164550781,
+        398.20904541015625,
+        442.88360595703125
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          226.8832778930664,
+          56.40714883804321,
+          390.9809875488281,
+          431.70104026794434
+        ],
+        "iou": 0.8749653159063503,
+        "error": 9.486230855184774,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          266.1160659790039,
+          133.83971214294434,
+          434.77691650390625,
+          356.0991096496582
+        ],
+        "iou": 0.41320631579292744,
+        "error": 33.473338378807526,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261129\\photo_20261129_074019_477620_seq38_e2737cca.jpg",
+      "target": "med_003",
+      "ref": [
+        448.9514465332031,
+        49.54716873168945,
+        637.5594482421875,
+        405.42401123046875
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          335.63365936279297,
+          61.20765924453735,
+          480.72208404541016,
+          427.6934337615967
+        ],
+        "iou": 0.10000149836233653,
+        "error": 136.13875716470287,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          459.11338806152344,
+          35.461134910583496,
+          640.0,
+          412.34888076782227
+        ],
+        "iou": 0.8845871767452173,
+        "error": 7.247501481992161,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261129\\photo_20261129_074019_477620_seq38_e2737cca.jpg",
+      "target": "erythromycin",
+      "ref": [
+        235.50889587402344,
+        75.76345825195312,
+        397.6497802734375,
+        449.191162109375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          232.0382308959961,
+          79.68441009521484,
+          396.605224609375,
+          446.44683837890625
+        ],
+        "iou": 0.9557312971793572,
+        "error": 2.33300617029665,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          252.8921127319336,
+          103.29228401184082,
+          419.5226287841797,
+          443.4301471710205
+        ],
+        "iou": 0.7242130071330288,
+        "error": 22.44368650751233,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261129\\photo_20261129_081444_805690_seq57_e25fc419.jpg",
+      "target": "erythromycin",
+      "ref": [
+        105.83763885498047,
+        43.302764892578125,
+        298.2457275390625,
+        421.67181396484375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          233.91481399536133,
+          59.75831866264343,
+          399.84771728515625,
+          434.9198913574219
+        ],
+        "iou": 0.20830350103932774,
+        "error": 115.79596764049553,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          113.4032154083252,
+          69.1217851638794,
+          269.11121368408203,
+          421.3397026062012
+        ],
+        "iou": 0.7533268339233717,
+        "error": 16.694322255216402,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261129\\photo_20261129_081444_805690_seq57_e25fc419.jpg",
+      "target": "hydrocortisone_butyrate",
+      "ref": [
+        367.6057434082031,
+        5.32456636428833,
+        545.064453125,
+        422.8636779785156
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          359.79835510253906,
+          18.69465172290802,
+          543.2515716552734,
+          425.4209518432617
+        ],
+        "iou": 0.9134078536413388,
+        "error": 9.303633193293756,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          339.4237518310547,
+          12.378301620483398,
+          510.7619094848633,
+          429.80066299438477
+        ],
+        "iou": 0.676587292119489,
+        "error": 32.01584527640687,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261129\\photo_20261129_085622_900131_seq93_f48c2487.jpg",
+      "target": "erythromycin",
+      "ref": [
+        119.48407745361328,
+        63.53886795043945,
+        288.913818359375,
+        424.5539855957031
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          230.18770217895508,
+          50.026209354400635,
+          385.3545379638672,
+          415.964298248291
+        ],
+        "iou": 0.2128148203329354,
+        "error": 104.1600848262433,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          137.0858860015869,
+          79.32835578918457,
+          314.7065734863281,
+          406.849422454834
+        ],
+        "iou": 0.7143187163039426,
+        "error": 21.718400435748475,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261129\\photo_20261129_085622_900131_seq93_f48c2487.jpg",
+      "target": "hydrocortisone_butyrate",
+      "ref": [
+        367.5777282714844,
+        32.685874938964844,
+        523.6875,
+        440.5672607421875
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          374.91912841796875,
+          24.390268921852112,
+          550.1792526245117,
+          423.2593631744385
+        ],
+        "iou": 0.7698559488713669,
+        "error": 21.214509317007487,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          372.8521728515625,
+          28.97731304168701,
+          506.9664001464844,
+          418.86119842529297
+        ],
+        "iou": 0.8070793320605986,
+        "error": 13.936723439321298,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_083805_938807_seq2_5445fea5.jpg",
+      "target": "med_003",
+      "ref": [
+        385.2623291015625,
+        25.28696060180664,
+        540.6950073242188,
+        351.38128662109375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          312.7951240539551,
+          32.84105658531189,
+          474.40181732177734,
+          394.9936008453369
+        ],
+        "iou": 0.351341248362223,
+        "error": 73.9466847938317,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          369.4923782348633,
+          11.971449851989746,
+          497.8645706176758,
+          300.99781036376953
+        ],
+        "iou": 0.5471275475499718,
+        "error": 43.27691754697338,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_083805_938807_seq2_5445fea5.jpg",
+      "target": "erythromycin",
+      "ref": [
+        129.18405151367188,
+        29.582860946655273,
+        282.0633239746094,
+        361.25653076171875
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          118.7978458404541,
+          39.52745318412781,
+          267.6202392578125,
+          384.0834045410156
+        ],
+        "iou": 0.7753357335566617,
+        "error": 20.557618090138423,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          389.9584197998047,
+          59.59287643432617,
+          513.5981369018555,
+          301.19444847106934
+        ],
+        "iou": 0.0,
+        "error": 246.61278181904837,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_083836_741462_seq3_096558eb.jpg",
+      "target": "med_003",
+      "ref": [
+        383.3187255859375,
+        31.666648864746094,
+        540.9376220703125,
+        357.50836181640625
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          333.1331253051758,
+          37.0847225189209,
+          495.24147033691406,
+          392.3863220214844
+        ],
+        "iou": 0.4906415314295643,
+        "error": 52.00259780552065,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          348.63399505615234,
+          7.089385986328125,
+          509.1462707519531,
+          344.15136337280273
+        ],
+        "iou": 0.594464314032236,
+        "error": 38.26903983616726,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_083836_741462_seq3_096558eb.jpg",
+      "target": "erythromycin",
+      "ref": [
+        130.68650817871094,
+        35.07259750366211,
+        284.7247009277344,
+        365.9394836425781
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          157.2651767730713,
+          56.9721257686615,
+          321.24317169189453,
+          398.1090545654297
+        ],
+        "iou": 0.5832101782739545,
+        "error": 41.547311833060334,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          166.30245208740234,
+          108.36081504821777,
+          329.67926025390625,
+          350.91625213623047
+        ],
+        "iou": 0.4642623125021776,
+        "error": 49.71522550877067,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_084114_672802_seq9_8047565c.jpg",
+      "target": "med_003",
+      "ref": [
+        405.70355224609375,
+        10.992197036743164,
+        574.12353515625,
+        355.796630859375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          336.9524383544922,
+          59.248512983322144,
+          488.1471252441406,
+          411.28440856933594
+        ],
+        "iou": 0.28150428989465703,
+        "error": 93.14430147766,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          413.5896301269531,
+          37.1497106552124,
+          593.0827713012695,
+          381.29716873168945
+        ],
+        "iou": 0.7446981173697392,
+        "error": 29.108526109082327,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_084114_672802_seq9_8047565c.jpg",
+      "target": "erythromycin",
+      "ref": [
+        166.1591033935547,
+        26.665075302124023,
+        321.8340148925781,
+        370.95794677734375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          199.7060203552246,
+          50.26645302772522,
+          373.709716796875,
+          378.20594787597656
+        ],
+        "iou": 0.5478059779342483,
+        "error": 45.41119902557442,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          203.68791580200195,
+          155.94182968139648,
+          369.78710174560547,
+          342.5833797454834
+        ],
+        "iou": 0.35254590571247496,
+        "error": 66.12186951539019,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_084142_767026_seq10_389e1100.jpg",
+      "target": "med_003",
+      "ref": [
+        404.8166809082031,
+        44.80949020385742,
+        563.758056640625,
+        373.92333984375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          395.46939849853516,
+          54.491955041885376,
+          551.6815185546875,
+          384.0996265411377
+        ],
+        "iou": 0.8246990473925653,
+        "error": 14.606078333807627,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          421.9302749633789,
+          29.581117630004883,
+          527.8831100463867,
+          352.38112449645996
+        ],
+        "iou": 0.6043415051908845,
+        "error": 20.64015797639073,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_084142_767026_seq10_389e1100.jpg",
+      "target": "erythromycin",
+      "ref": [
+        173.46705627441406,
+        58.091915130615234,
+        321.1705627441406,
+        391.6385192871094
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          253.02043914794922,
+          69.68688726425171,
+          452.7698516845703,
+          402.2137641906738
+        ],
+        "iou": 0.23404526743915738,
+        "error": 106.15668765750529,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          194.61492538452148,
+          87.62045860290527,
+          359.2162322998047,
+          380.84455490112305
+        ],
+        "iou": 0.6141673169220325,
+        "error": 31.043757316557027,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_085517_790623_seq14_5ff81764.jpg",
+      "target": "med_003",
+      "ref": [
+        378.297119140625,
+        0.0,
+        542.772705078125,
+        346.0053405761719
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          331.7981719970703,
+          23.476831912994385,
+          544.7568511962891,
+          351.55245780944824
+        ],
+        "iou": 0.7195112398730993,
+        "error": 26.570458851774788,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          402.1559524536133,
+          40.09992599487305,
+          508.9255142211914,
+          321.6097927093506
+        ],
+        "iou": 0.5281494561831804,
+        "error": 9.305841966400994,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_085517_790623_seq14_5ff81764.jpg",
+      "target": "erythromycin",
+      "ref": [
+        31.080276489257812,
+        9.671842575073242,
+        204.28762817382812,
+        355.50384521484375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          196.13384246826172,
+          75.66538095474243,
+          435.6266403198242,
+          449.90057945251465
+        ],
+        "iou": 0.015496176749948154,
+        "error": 213.80605437104026,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          39.32822227478027,
+          100.20142078399658,
+          248.19459915161133,
+          331.5751075744629
+        ],
+        "iou": 0.5447830995342321,
+        "error": 42.296002491440476,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_085543_655471_seq15_6f388ddf.jpg",
+      "target": "med_003",
+      "ref": [
+        378.3033752441406,
+        29.55402183532715,
+        536.3038940429688,
+        360.80047607421875
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          336.4309310913086,
+          46.774224042892456,
+          491.47899627685547,
+          353.7840270996094
+        ],
+        "iou": 0.5329769288417564,
+        "error": 43.647868435496285,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          358.8264465332031,
+          32.36430644989014,
+          533.3313751220703,
+          336.1937141418457
+        ],
+        "iou": 0.8085528629814153,
+        "error": 15.645000179293325,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_085543_655471_seq15_6f388ddf.jpg",
+      "target": "erythromycin",
+      "ref": [
+        48.65135192871094,
+        38.94991683959961,
+        206.89398193359375,
+        374.3133544921875
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          150.22650718688965,
+          58.0508816242218,
+          321.0578155517578,
+          424.53423500061035
+        ],
+        "iou": 0.1833359998706027,
+        "error": 113.30140064913101,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          38.67997169494629,
+          53.694233894348145,
+          201.4902114868164,
+          377.78234481811523
+        ],
+        "iou": 0.8622654929425779,
+        "error": 11.91763214938655,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_093942_577334_seq62_90790c87.jpg",
+      "target": "erythromycin",
+      "ref": [
+        36.09333038330078,
+        20.09334945678711,
+        209.41651916503906,
+        366.7164306640625
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          36.52180194854736,
+          20.325191617012024,
+          212.3064422607422,
+          384.51756477355957
+        ],
+        "iou": 0.9327371892666815,
+        "error": 9.1678783842034,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          40.97914695739746,
+          47.372260093688965,
+          216.98198318481445,
+          362.44537353515625
+        ],
+        "iou": 0.8496448859141951,
+        "error": 13.080478885277106,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_095232_618722_seq1_c8d4dcbd.jpg",
+      "target": "med_003",
+      "ref": [
+        99.63534545898438,
+        58.46696472167969,
+        250.02198791503906,
+        386.8543701171875
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          330.05367279052734,
+          52.98640966415405,
+          496.1294174194336,
+          390.76995849609375
+        ],
+        "iou": 0.0,
+        "error": 238.26416329820157,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          89.23944473266602,
+          36.62871837615967,
+          254.29534912109375,
+          368.85303497314453
+        ],
+        "iou": 0.811186860405837,
+        "error": 20.15364572131256,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_095232_618722_seq1_c8d4dcbd.jpg",
+      "target": "erythromycin",
+      "ref": [
+        312.31732177734375,
+        51.8350715637207,
+        465.9854431152344,
+        387.31964111328125
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          273.68396759033203,
+          40.5190372467041,
+          416.3829803466797,
+          387.258939743042
+        ],
+        "iou": 0.527867687324331,
+        "error": 44.483113393494335,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          349.8847961425781,
+          64.50751304626465,
+          498.5873031616211,
+          385.25630950927734
+        ],
+        "iou": 0.6005316575176746,
+        "error": 35.48340705239862,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_101332_765911_seq8_eb9f9bcf.jpg",
+      "target": "med_003",
+      "ref": [
+        133.56483459472656,
+        15.250338554382324,
+        278.79156494140625,
+        351.81927490234375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          348.50311279296875,
+          23.055399656295776,
+          509.6718215942383,
+          354.11656379699707
+        ],
+        "iou": 0.0,
+        "error": 222.9664904712206,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          117.17178344726562,
+          9.612078666687012,
+          238.94819259643555,
+          307.56969451904297
+        ],
+        "iou": 0.5667229184875424,
+        "error": 37.58767063188585,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_101332_765911_seq8_eb9f9bcf.jpg",
+      "target": "erythromycin",
+      "ref": [
+        338.33099365234375,
+        23.312049865722656,
+        490.6702880859375,
+        368.368408203125
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          330.7106018066406,
+          19.72593605518341,
+          488.4613800048828,
+          361.7300033569336
+        ],
+        "iou": 0.9119836058932611,
+        "error": 7.091472322656176,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          377.9825210571289,
+          97.00917720794678,
+          455.33470153808594,
+          320.83056449890137
+        ],
+        "iou": 0.32936099761863746,
+        "error": 13.256465082497565,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_101348_726342_seq9_bdfd20ce.jpg",
+      "target": "med_003",
+      "ref": [
+        138.4555206298828,
+        37.32126235961914,
+        279.52532958984375,
+        368.193359375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          343.00540924072266,
+          38.23894500732422,
+          527.5300598144531,
+          373.159818649292
+        ],
+        "iou": 0.0,
+        "error": 226.29643509976958,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          120.40414810180664,
+          43.1557559967041,
+          259.9113082885742,
+          353.74966621398926
+        ],
+        "iou": 0.7215277877449005,
+        "error": 19.318386376470972,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261130\\photo_20261130_101348_726342_seq9_bdfd20ce.jpg",
+      "target": "erythromycin",
+      "ref": [
+        336.9766540527344,
+        45.861572265625,
+        487.0332946777344,
+        383.2121887207031
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          342.6992416381836,
+          34.88054037094116,
+          509.9066925048828,
+          386.7220115661621
+        ],
+        "iou": 0.801355385138457,
+        "error": 14.77793411115638,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          333.96636962890625,
+          45.03737926483154,
+          466.6944122314453,
+          336.9459056854248
+        ],
+        "iou": 0.731655746965004,
+        "error": 26.28067981822592,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261202\\photo_20261202_071809_915969_seq26_138af2cc.jpg",
+      "target": "erythromycin",
+      "ref": [
+        371.29400634765625,
+        45.20341491699219,
+        533.6708984375,
+        378.69354248046875
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          329.6365737915039,
+          37.414644956588745,
+          512.5489807128906,
+          384.7079086303711
+        ],
+        "iou": 0.6675406328480029,
+        "error": 31.402210633000415,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          360.09002685546875,
+          69.48873996734619,
+          478.85066986083984,
+          338.3474922180176
+        ],
+        "iou": 0.5058754600642268,
+        "error": 33.974780887656145,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261202\\photo_20261202_071809_915969_seq26_138af2cc.jpg",
+      "target": "hydrocortisone_butyrate",
+      "ref": [
+        86.15035247802734,
+        29.193538665771484,
+        238.21356201171875,
+        388.452392578125
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          229.12044525146484,
+          27.082990407943726,
+          448.7446594238281,
+          413.93494606018066
+        ],
+        "iou": 0.02396313834919535,
+        "error": 177.1364884000467,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          450.76141357421875,
+          161.20448112487793,
+          640.0,
+          304.89818572998047
+        ],
+        "iou": 0.0,
+        "error": 383.96392468206074,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_015338_957929_seq1_a1dc049d.jpg",
+      "target": "med_003",
+      "ref": [
+        290.8235168457031,
+        15.886630058288574,
+        433.27056884765625,
+        318.2688293457031
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          293.2279968261719,
+          22.258758544921875,
+          436.5868377685547,
+          328.956356048584
+        ],
+        "iou": 0.9093333915463245,
+        "error": 8.996649420445527,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          311.52881622314453,
+          26.790361404418945,
+          414.6974182128906,
+          324.68934059143066
+        ],
+        "iou": 0.6875692915136808,
+        "error": 8.72747729361752,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_015403_391431_seq2_86f53136.jpg",
+      "target": "med_003",
+      "ref": [
+        290.9766540527344,
+        26.380922317504883,
+        429.53643798828125,
+        333.77001953125
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          298.3770561218262,
+          26.668701767921448,
+          431.00635528564453,
+          331.177453994751
+        ],
+        "iou": 0.9279685113488357,
+        "error": 4.582428520051003,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          278.7698745727539,
+          43.269195556640625,
+          416.7619323730469,
+          345.770788192749
+        ],
+        "iou": 0.7645486087946621,
+        "error": 19.09608171160405,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_021817_544997_seq11_14d68018.jpg",
+      "target": "med_003",
+      "ref": [
+        133.29095458984375,
+        28.174274444580078,
+        293.52020263671875,
+        349.4088134765625
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          315.2857208251953,
+          45.76512694358826,
+          498.8744354248047,
+          365.54443359375
+        ],
+        "iou": 0.0,
+        "error": 194.40725423681468,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          370.6459045410156,
+          0.0,
+          559.0463638305664,
+          340.21227836608887
+        ],
+        "iou": 0.0,
+        "error": 252.1338877229961,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_021817_544997_seq11_14d68018.jpg",
+      "target": "erythromycin",
+      "ref": [
+        366.7064514160156,
+        26.367704391479492,
+        538.3644409179688,
+        354.5378112792969
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          275.52595138549805,
+          82.62800216674805,
+          462.5436782836914,
+          419.8785209655762
+        ],
+        "iou": 0.27916726922731455,
+        "error": 103.2911258861322,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          388.83853912353516,
+          28.816123008728027,
+          507.7125549316406,
+          375.8082389831543
+        ],
+        "iou": 0.6578125039265993,
+        "error": 12.601295900777739,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_021906_314811_seq12_76983b47.jpg",
+      "target": "med_003",
+      "ref": [
+        155.1785430908203,
+        76.21807861328125,
+        318.1053466796875,
+        428.8753662109375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          160.0311279296875,
+          55.138224363327026,
+          334.95086669921875,
+          440.0415802001953
+        ],
+        "iou": 0.8074629399539868,
+        "error": 11.927782879317457,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          142.01363563537598,
+          89.0163516998291,
+          305.1959419250488,
+          408.05030822753906
+        ],
+        "iou": 0.7762354890111215,
+        "error": 13.640922192150285,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_021906_314811_seq12_76983b47.jpg",
+      "target": "erythromycin",
+      "ref": [
+        398.4415588378906,
+        70.96675109863281,
+        586.8214111328125,
+        439.681640625
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          115.37972450256348,
+          115.87443351745605,
+          318.01727294921875,
+          462.6950454711914
+        ],
+        "iou": 0.0,
+        "error": 278.01498418229016,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          480.90450286865234,
+          125.94403266906738,
+          586.2269592285156,
+          382.04973220825195
+        ],
+        "iou": 0.38834265473810975,
+        "error": 40.95575981090512,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_021928_026516_seq13_1d302052.jpg",
+      "target": "med_003",
+      "ref": [
+        159.20277404785156,
+        92.25421905517578,
+        316.834228515625,
+        439.6698303222656
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          145.20816802978516,
+          67.43354558944702,
+          317.5025939941406,
+          442.4706745147705
+        ],
+        "iou": 0.8475136854328095,
+        "error": 12.869164387596168,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          170.16799926757812,
+          101.65307521820068,
+          328.8676452636719,
+          424.2557144165039
+        ],
+        "iou": 0.8067933532256755,
+        "error": 11.886135643412663,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_021928_026516_seq13_1d302052.jpg",
+      "target": "erythromycin",
+      "ref": [
+        395.6155700683594,
+        89.80586242675781,
+        575.726318359375,
+        446.8524475097656
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          110.14745712280273,
+          155.32934188842773,
+          325.85636138916016,
+          465.0549602508545
+        ],
+        "iou": 0.0,
+        "error": 270.92290917873663,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          446.49707794189453,
+          150.118088722229,
+          595.2113342285156,
+          362.1433639526367
+        ],
+        "iou": 0.4003531289867975,
+        "error": 37.2379319641755,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_023140_261704_seq14_eca334c8.jpg",
+      "target": "med_003",
+      "ref": [
+        141.5036163330078,
+        81.64270782470703,
+        298.86053466796875,
+        422.3665771484375
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          168.54015350341797,
+          72.53353357315063,
+          389.1380310058594,
+          421.86169624328613
+        ],
+        "iou": 0.5135286471576076,
+        "error": 58.85365858326681,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          131.69315338134766,
+          31.254072189331055,
+          334.30484771728516,
+          394.96739387512207
+        ],
+        "iou": 0.632067486823698,
+        "error": 40.95130962924287,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_023140_261704_seq14_eca334c8.jpg",
+      "target": "erythromycin",
+      "ref": [
+        414.2791442871094,
+        76.92365264892578,
+        597.2608642578125,
+        420.0870666503906
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          185.37710189819336,
+          155.0907039642334,
+          454.6011734008789,
+          457.8146266937256
+        ],
+        "iou": 0.07997418145690693,
+        "error": 194.60837761683763,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          526.3685989379883,
+          151.2952995300293,
+          582.7878570556641,
+          408.76413345336914
+        ],
+        "iou": 0.2313360692062378,
+        "error": 58.10359521950451,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_023201_936718_seq15_74f51a27.jpg",
+      "target": "med_003",
+      "ref": [
+        144.5482940673828,
+        101.23338317871094,
+        301.5645751953125,
+        439.7421569824219
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          196.26773834228516,
+          87.27436065673828,
+          383.09513092041016,
+          427.8886413574219
+        ],
+        "iou": 0.41746638173412515,
+        "error": 67.86355727779991,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          414.65770721435547,
+          83.74388694763184,
+          593.5533905029297,
+          427.6954650878906
+        ],
+        "iou": 0.0,
+        "error": 281.43685119435753,
+        "accepted": false,
+        "inside": false,
+        "exclusive": false
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261204\\photo_20261204_023201_936718_seq15_74f51a27.jpg",
+      "target": "erythromycin",
+      "ref": [
+        414.5424499511719,
+        95.5744857788086,
+        591.658935546875,
+        437.03033447265625
+      ],
+      "count": 2,
+      "source": "historical_detector",
+      "common": false,
+      "v11": {
+        "box": [
+          145.3282356262207,
+          119.86134052276611,
+          366.7447280883789,
+          447.4984931945801
+        ],
+        "iou": 0.0,
+        "error": 247.6745890151097,
+        "accepted": true,
+        "inside": false,
+        "exclusive": false
+      },
+      "v12": {
+        "box": [
+          453.3340835571289,
+          122.83361434936523,
+          591.7238616943359,
+          379.110803604126
+        ],
+        "iou": 0.585999376130486,
+        "error": 24.748194403554614,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261207\\photo_20261207_022449_202817_seq2_340ace3b.jpg",
+      "target": "erythromycin",
+      "ref": [
+        320.8055725097656,
+        61.76532745361328,
+        457.4582214355469,
+        393.22821044921875
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          302.4375343322754,
+          60.676517486572266,
+          478.42350006103516,
+          427.3663330078125
+        ],
+        "iou": 0.7019013446027706,
+        "error": 16.57560497175656,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          338.07750701904297,
+          130.25917053222656,
+          502.66204833984375,
+          337.3842716217041
+        ],
+        "iou": 0.45238912045391383,
+        "error": 31.87177764797491,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261207\\photo_20261207_031421_371573_seq34_1258d037.jpg",
+      "target": "erythromycin",
+      "ref": [
+        259.3943176269531,
+        82.8380355834961,
+        410.2699279785156,
+        442.18243408203125
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          269.33380126953125,
+          63.00114870071411,
+          427.7056121826172,
+          420.7702445983887
+        ],
+        "iou": 0.7529939184671159,
+        "error": 24.753212497153832,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          284.55493927001953,
+          163.11079502105713,
+          423.44356536865234,
+          365.3936576843262
+        ],
+        "iou": 0.44707266341505575,
+        "error": 19.246126580735144,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261207\\photo_20261207_032437_074580_seq40_4869a9a1.jpg",
+      "target": "erythromycin",
+      "ref": [
+        251.70584106445312,
+        66.3262939453125,
+        409.6022033691406,
+        434.5008850097656
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          260.15573501586914,
+          69.14616107940674,
+          411.6176223754883,
+          431.76289558410645
+        ],
+        "iou": 0.9206230830616574,
+        "error": 5.232816623556447,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          272.0103454589844,
+          96.4220380783081,
+          415.0616455078125,
+          434.562463760376
+        ],
+        "iou": 0.7754372227253651,
+        "error": 19.832076697057047,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261207\\photo_20261207_032857_417949_seq51_8530eb0d.jpg",
+      "target": "erythromycin",
+      "ref": [
+        247.17230224609375,
+        65.6757583618164,
+        399.91943359375,
+        429.2655334472656
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          229.87869262695312,
+          62.30720043182373,
+          390.1614761352539,
+          434.9839782714844
+        ],
+        "iou": 0.8215568260696738,
+        "error": 13.57671950225398,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          251.4483642578125,
+          92.51418113708496,
+          412.2891616821289,
+          425.6049156188965
+        ],
+        "iou": 0.8289704883260812,
+        "error": 14.267909536903296,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261207\\photo_20261207_035317_891734_seq67_ba0ccc44.jpg",
+      "target": "erythromycin",
+      "ref": [
+        241.63372802734375,
+        32.38970184326172,
+        394.826904296875,
+        401.2034912109375
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          228.24831008911133,
+          50.480124950408936,
+          381.8117141723633,
+          421.6088104248047
+        ],
+        "iou": 0.7642677164843585,
+        "error": 23.339420959658415,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          236.38198852539062,
+          50.96850872039795,
+          400.07286071777344,
+          394.1329765319824
+        ],
+        "iou": 0.8746844830061602,
+        "error": 5.754146825610719,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261207\\photo_20261207_040539_808738_seq75_d3f3ca1f.jpg",
+      "target": "erythromycin",
+      "ref": [
+        283.6710510253906,
+        68.87123107910156,
+        433.1825866699219,
+        423.61456298828125
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          275.8581352233887,
+          53.573241233825684,
+          418.9612579345703,
+          379.2338275909424
+        ],
+        "iou": 0.7283154064255752,
+        "error": 31.808246489375186,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          303.21422576904297,
+          104.58136081695557,
+          453.7892150878906,
+          395.1273536682129
+        ],
+        "iou": 0.6397549281280425,
+        "error": 20.397164467632408,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261209\\photo_20261209_081653_830677_seq31_cff3736a.jpg",
+      "target": "erythromycin",
+      "ref": [
+        254.29664611816406,
+        25.383453369140625,
+        399.9652099609375,
+        374.84906005859375
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          219.1448974609375,
+          48.53984355926514,
+          377.74112701416016,
+          386.9095230102539
+        ],
+        "iou": 0.6265601211389608,
+        "error": 33.6608555946705,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          269.1863822937012,
+          66.78694725036621,
+          444.6885681152344,
+          367.2784423828125
+        ],
+        "iou": 0.6107364807859164,
+        "error": 34.27238147514193,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261209\\photo_20261209_090232_334893_seq47_8b75db64.jpg",
+      "target": "erythromycin",
+      "ref": [
+        239.0154571533203,
+        28.430927276611328,
+        386.7724609375,
+        377.05963134765625
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          202.43108749389648,
+          40.0248920917511,
+          366.96537017822266,
+          400.3427982330322
+        ],
+        "iou": 0.6372305183751613,
+        "error": 33.152719058204944,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          210.95270156860352,
+          59.9981689453125,
+          406.9623565673828,
+          364.6721649169922
+        ],
+        "iou": 0.679885634264221,
+        "error": 10.366360282785491,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261209\\photo_20261209_091205_704676_seq66_928f4127.jpg",
+      "target": "erythromycin",
+      "ref": [
+        59.24546813964844,
+        71.97237396240234,
+        222.9756622314453,
+        403.312255859375
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          33.68622303009033,
+          79.21398639678955,
+          195.8918571472168,
+          409.99317169189453
+        ],
+        "iou": 0.6961401559808758,
+        "error": 27.22649227796502,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          56.80106163024902,
+          61.78413391113281,
+          214.39428329467773,
+          368.6100196838379
+        ],
+        "iou": 0.8133992627807682,
+        "error": 23.112349515867052,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    },
+    {
+      "path": "C:\\Users\\10766\\Desktop\\grasp_controller_handoff_20261109\\k210_camera\\vision_grasp_images\\20261209\\photo_20261209_092106_144719_seq72_08763cf3.jpg",
+      "target": "erythromycin",
+      "ref": [
+        233.22337341308594,
+        55.27162170410156,
+        386.8688659667969,
+        404.67083740234375
+      ],
+      "count": 1,
+      "source": "historical_detector",
+      "common": true,
+      "v11": {
+        "box": [
+          218.72047424316406,
+          45.60019612312317,
+          381.62078857421875,
+          407.7939033508301
+        ],
+        "iou": 0.8523024359515086,
+        "error": 10.404110834771945,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      },
+      "v12": {
+        "box": [
+          274.59428787231445,
+          55.51259994506836,
+          401.0594177246094,
+          385.9434127807617
+        ],
+        "iou": 0.6355545864388692,
+        "error": 29.278085780882055,
+        "accepted": true,
+        "inside": true,
+        "exclusive": true
+      }
+    }
+  ],
+  "images": {
+    "train": {
+      "total": 260,
+      "multi": 47,
+      "targets": 307,
+      "sources": {
+        "historical_target": 176,
+        "historical_detector": 84
+      }
+    },
+    "val": {
+      "total": 16,
+      "multi": 16,
+      "targets": 32,
+      "sources": {
+        "historical_detector": 16
+      }
+    },
+    "test": {
+      "total": 46,
+      "multi": 19,
+      "targets": 65,
+      "sources": {
+        "historical_target": 14,
+        "historical_detector": 32
+      }
+    }
+  },
+  "base": "E:\\medicine_vla\\training\\v0.5_20261210_002215",
+  "backbone": "E:\\medicine_vla\\models\\smolvlm2-4cde9d2",
+  "width": 1008,
+  "threshold": 0.25,
+  "relative": true
+}

@@ -1,0 +1,3179 @@
+{
+  "version": "V1.1",
+  "base": "E:\\medicine_vla\\training\\v0.5_20261210_002215",
+  "backbone": "E:\\medicine_vla\\models\\smolvlm2-4cde9d2",
+  "channels": 960,
+  "images": 597,
+  "peak_cuda_mib": 1537.43408203125,
+  "target_epoch": 55,
+  "presence_threshold": 0.35,
+  "target_counts": {
+    "train": {
+      "K210": {
+        "present": 236
+      },
+      "YOLO annotations": {
+        "present": 248,
+        "absent": 478
+      }
+    },
+    "val": {
+      "K210": {
+        "present": 32
+      },
+      "YOLO annotations": {
+        "absent": 53,
+        "present": 31
+      }
+    },
+    "test": {
+      "K210": {
+        "present": 30
+      },
+      "YOLO annotations": {
+        "present": 31,
+        "absent": 56
+      }
+    }
+  },
+  "target_validation": [
+    {
+      "epoch": 5,
+      "score": 0.3760107816711591,
+      "threshold": 0.65,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 28,
+      "positive_iou_50": 18,
+      "absent_rejected": 51,
+      "multi": 9,
+      "multi_target_only": 5
+    },
+    {
+      "epoch": 10,
+      "score": 0.2936507936507937,
+      "threshold": 0.65,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 36,
+      "positive_iou_50": 26,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 5
+    },
+    {
+      "epoch": 15,
+      "score": 0.24603174603174605,
+      "threshold": 0.65,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 40,
+      "positive_iou_50": 32,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 5
+    },
+    {
+      "epoch": 20,
+      "score": 0.19047619047619047,
+      "threshold": 0.65,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 52,
+      "positive_iou_50": 39,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 5
+    },
+    {
+      "epoch": 25,
+      "score": 0.17460317460317465,
+      "threshold": 0.5,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 54,
+      "positive_iou_50": 41,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 6
+    },
+    {
+      "epoch": 30,
+      "score": 0.18253968253968256,
+      "threshold": 0.5,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 56,
+      "positive_iou_50": 40,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 7
+    },
+    {
+      "epoch": 35,
+      "score": 0.15873015873015872,
+      "threshold": 0.5,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 58,
+      "positive_iou_50": 43,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 8
+    },
+    {
+      "epoch": 40,
+      "score": 0.15873015873015872,
+      "threshold": 0.35,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 59,
+      "positive_iou_50": 43,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 8
+    },
+    {
+      "epoch": 45,
+      "score": 0.13492063492063489,
+      "threshold": 0.35,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 56,
+      "positive_iou_50": 46,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 7
+    },
+    {
+      "epoch": 50,
+      "score": 0.1428571428571428,
+      "threshold": 0.35,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 56,
+      "positive_iou_50": 45,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 7
+    },
+    {
+      "epoch": 55,
+      "score": 0.12698412698412698,
+      "threshold": 0.35,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 58,
+      "positive_iou_50": 47,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 8
+    },
+    {
+      "epoch": 60,
+      "score": 0.1507936507936508,
+      "threshold": 0.2,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 57,
+      "positive_iou_50": 44,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 7
+    },
+    {
+      "epoch": 65,
+      "score": 0.15873015873015872,
+      "threshold": 0.5,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 55,
+      "positive_iou_50": 43,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 7
+    },
+    {
+      "epoch": 70,
+      "score": 0.16666666666666674,
+      "threshold": 0.5,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 57,
+      "positive_iou_50": 42,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 6
+    },
+    {
+      "epoch": 75,
+      "score": 0.13492063492063489,
+      "threshold": 0.35,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 56,
+      "positive_iou_50": 46,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 7
+    },
+    {
+      "epoch": 80,
+      "score": 0.12698412698412698,
+      "threshold": 0.5,
+      "items": 116,
+      "positive": 63,
+      "negative": 53,
+      "positive_center": 57,
+      "positive_iou_50": 47,
+      "absent_rejected": 53,
+      "multi": 9,
+      "multi_target_only": 7
+    }
+  ],
+  "target_test": {
+    "K210": {
+      "metrics": {
+        "items": 30,
+        "positive": 30,
+        "negative": 0,
+        "positive_center": 29,
+        "positive_iou_50": 29,
+        "absent_rejected": 0,
+        "multi": 6,
+        "multi_target_only": 5
+      },
+      "rows": [
+        {
+          "image": "photo_20261110_095840_052169_seq46_44f0a68b.jpg",
+          "target": "med_003",
+          "expected": [
+            41.78498840332031,
+            63.75200653076172,
+            176.72938537597656,
+            352.3660888671875
+          ],
+          "accepted": true,
+          "box": [
+            44.4867467880249,
+            71.24807596206665,
+            205.42543411254883,
+            393.7775230407715
+          ],
+          "correct": true,
+          "iou": 0.6925634298019342,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261111_130625_234186_seq56_7b10d30b.jpg",
+          "target": "med_003",
+          "expected": [
+            231.6380157470703,
+            57.95769119262695,
+            354.8606262207031,
+            349.3178405761719
+          ],
+          "accepted": true,
+          "box": [
+            228.56525421142578,
+            54.98687982559204,
+            343.2693099975586,
+            350.59361457824707
+          ],
+          "correct": true,
+          "iou": 0.8723431058412954,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261111_133736_434239_seq63_74a4e8e0.jpg",
+          "target": "med_003",
+          "expected": [
+            274.98443603515625,
+            40.417564392089844,
+            390.64605712890625,
+            317.54400634765625
+          ],
+          "accepted": true,
+          "box": [
+            274.9337387084961,
+            40.7534122467041,
+            395.39005279541016,
+            320.8827209472656
+          ],
+          "correct": true,
+          "iou": 0.9476605882609633,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261112_083542_538409_seq25_e6866719.jpg",
+          "target": "med_003",
+          "expected": [
+            275.88128662109375,
+            35.63512420654297,
+            385.5810546875,
+            266.04052734375
+          ],
+          "accepted": true,
+          "box": [
+            265.3821563720703,
+            22.38042712211609,
+            371.6500473022461,
+            263.77758979797363
+          ],
+          "correct": true,
+          "iou": 0.7513573967405652,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261112_093820_810959_seq73_d48d854f.jpg",
+          "target": "med_003",
+          "expected": [
+            281.4035949707031,
+            4.611137390136719,
+            391.4651794433594,
+            236.5252227783203
+          ],
+          "accepted": true,
+          "box": [
+            269.73058700561523,
+            15.54548978805542,
+            370.9005355834961,
+            232.4315071105957
+          ],
+          "correct": true,
+          "iou": 0.6918398458609678,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261112_094935_885547_seq85_ef5c58eb.jpg",
+          "target": "med_003",
+          "expected": [
+            280.416259765625,
+            2.411151170730591,
+            389.5090026855469,
+            231.59664916992188
+          ],
+          "accepted": true,
+          "box": [
+            283.50847244262695,
+            10.492214262485504,
+            395.41271209716797,
+            238.09069633483887
+          ],
+          "correct": true,
+          "iou": 0.8669355067225862,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261112_095006_821222_seq86_f943f04a.jpg",
+          "target": "med_003",
+          "expected": [
+            280.3791198730469,
+            2.0743408203125,
+            389.50201416015625,
+            232.26210021972656
+          ],
+          "accepted": true,
+          "box": [
+            286.2614059448242,
+            11.007644534111023,
+            398.56666564941406,
+            232.35285758972168
+          ],
+          "correct": true,
+          "iou": 0.8418216498777885,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261117_082353_154245_seq69_2d27571d.jpg",
+          "target": "med_003",
+          "expected": [
+            329.549560546875,
+            104.4900131225586,
+            487.0735778808594,
+            454.9942932128906
+          ],
+          "accepted": true,
+          "box": [
+            345.5094909667969,
+            111.66295766830444,
+            508.06461334228516,
+            453.7636184692383
+          ],
+          "correct": true,
+          "iou": 0.7761844653170601,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261117_092331_008042_seq129_abf78c6e.jpg",
+          "target": "med_003",
+          "expected": [
+            333.8463439941406,
+            79.86033630371094,
+            482.8193664550781,
+            423.9229431152344
+          ],
+          "accepted": true,
+          "box": [
+            326.6645812988281,
+            81.60367012023926,
+            491.1006546020508,
+            426.2621784210205
+          ],
+          "correct": true,
+          "iou": 0.8957096893225076,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_121849_782887_seq4_6492f416.jpg",
+          "target": "med_003",
+          "expected": [
+            262.363525390625,
+            102.11943817138672,
+            400.3112487792969,
+            429.4984130859375
+          ],
+          "accepted": true,
+          "box": [
+            267.1295738220215,
+            98.6518406867981,
+            407.98816680908203,
+            428.27253341674805
+          ],
+          "correct": true,
+          "iou": 0.9020660468707686,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261124_075655_927395_seq62_cce6bccd.jpg",
+          "target": "med_003",
+          "expected": [
+            278.0099792480469,
+            56.90200424194336,
+            380.14404296875,
+            262.671630859375
+          ],
+          "accepted": true,
+          "box": [
+            261.83570861816406,
+            39.87010717391968,
+            384.3974304199219,
+            245.86772918701172
+          ],
+          "correct": true,
+          "iou": 0.7157717968582288,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_085852_505229_seq12_0d461afe.jpg",
+          "target": "med_003",
+          "expected": [
+            308.6294860839844,
+            38.53506851196289,
+            442.2288818359375,
+            351.37579345703125
+          ],
+          "accepted": true,
+          "box": [
+            321.8210220336914,
+            35.59203028678894,
+            467.5381851196289,
+            353.5396099090576
+          ],
+          "correct": true,
+          "iou": 0.7465422308701556,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090059_401576_seq14_bf0d173b.jpg",
+          "target": "med_003",
+          "expected": [
+            311.6382751464844,
+            47.28540802001953,
+            449.9766845703125,
+            361.7178955078125
+          ],
+          "accepted": true,
+          "box": [
+            310.9929847717285,
+            39.23531770706177,
+            442.5900650024414,
+            362.5975513458252
+          ],
+          "correct": true,
+          "iou": 0.9175369432950058,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_084528_666501_seq6_415d4a14.jpg",
+          "target": "med_003",
+          "expected": [
+            386.89495849609375,
+            33.43357849121094,
+            537.93115234375,
+            335.9762878417969
+          ],
+          "accepted": true,
+          "box": [
+            388.94031524658203,
+            22.08153247833252,
+            552.8602981567383,
+            316.58952713012695
+          ],
+          "correct": true,
+          "iou": 0.8147005663937293,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261129_073952_976232_seq37_b17da00b.jpg",
+          "target": "erythromycin",
+          "expected": [
+            236.16136169433594,
+            54.57881164550781,
+            398.20904541015625,
+            442.88360595703125
+          ],
+          "accepted": true,
+          "box": [
+            226.8832778930664,
+            56.40714883804321,
+            390.9809875488281,
+            431.70104026794434
+          ],
+          "correct": true,
+          "iou": 0.8749653159063503,
+          "center_inside": true,
+          "target_only": true
+        },
+        {
+          "image": "photo_20261129_074019_477620_seq38_e2737cca.jpg",
+          "target": "erythromycin",
+          "expected": [
+            235.50889587402344,
+            75.76345825195312,
+            397.6497802734375,
+            449.191162109375
+          ],
+          "accepted": true,
+          "box": [
+            232.03824996948242,
+            79.68438863754272,
+            396.60526275634766,
+            446.44683837890625
+          ],
+          "correct": true,
+          "iou": 0.9557316864045541,
+          "center_inside": true,
+          "target_only": true
+        },
+        {
+          "image": "photo_20261129_081444_805690_seq57_e25fc419.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            367.6057434082031,
+            5.32456636428833,
+            545.064453125,
+            422.8636779785156
+          ],
+          "accepted": true,
+          "box": [
+            359.79835510253906,
+            18.694655299186707,
+            543.2514953613281,
+            425.4209518432617
+          ],
+          "correct": true,
+          "iou": 0.9134074514301418,
+          "center_inside": true,
+          "target_only": true
+        },
+        {
+          "image": "photo_20261129_085622_900131_seq93_f48c2487.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            367.5777282714844,
+            32.685874938964844,
+            523.6875,
+            440.5672607421875
+          ],
+          "accepted": true,
+          "box": [
+            374.91912841796875,
+            24.390268921852112,
+            550.1792526245117,
+            423.2593631744385
+          ],
+          "correct": true,
+          "iou": 0.7698559488713669,
+          "center_inside": true,
+          "target_only": true
+        },
+        {
+          "image": "photo_20261202_071809_915969_seq26_138af2cc.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            86.15035247802734,
+            29.193538665771484,
+            238.21356201171875,
+            388.452392578125
+          ],
+          "accepted": true,
+          "box": [
+            229.12044525146484,
+            27.08300292491913,
+            448.7446594238281,
+            413.93494606018066
+          ],
+          "correct": false,
+          "iou": 0.023963138832417432,
+          "center_inside": false,
+          "target_only": false
+        },
+        {
+          "image": "photo_20261204_023140_261704_seq14_eca334c8.jpg",
+          "target": "med_003",
+          "expected": [
+            141.5036163330078,
+            81.64270782470703,
+            298.86053466796875,
+            422.3665771484375
+          ],
+          "accepted": true,
+          "box": [
+            168.5401725769043,
+            72.53353357315063,
+            389.1380310058594,
+            421.86169624328613
+          ],
+          "correct": true,
+          "iou": 0.513528573031759,
+          "center_inside": true,
+          "target_only": true
+        },
+        {
+          "image": "photo_20261207_022449_202817_seq2_340ace3b.jpg",
+          "target": "erythromycin",
+          "expected": [
+            320.8055725097656,
+            61.76532745361328,
+            457.4582214355469,
+            393.22821044921875
+          ],
+          "accepted": true,
+          "box": [
+            302.4375343322754,
+            60.67652463912964,
+            478.4234619140625,
+            427.3663330078125
+          ],
+          "correct": true,
+          "iou": 0.7019015104390657,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261207_031421_371573_seq34_1258d037.jpg",
+          "target": "erythromycin",
+          "expected": [
+            259.3943176269531,
+            82.8380355834961,
+            410.2699279785156,
+            442.18243408203125
+          ],
+          "accepted": true,
+          "box": [
+            269.33380126953125,
+            63.00114870071411,
+            427.7056121826172,
+            420.7702445983887
+          ],
+          "correct": true,
+          "iou": 0.7529939184671159,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261207_032437_074580_seq40_4869a9a1.jpg",
+          "target": "erythromycin",
+          "expected": [
+            251.70584106445312,
+            66.3262939453125,
+            409.6022033691406,
+            434.5008850097656
+          ],
+          "accepted": true,
+          "box": [
+            260.15573501586914,
+            69.14616107940674,
+            411.6176223754883,
+            431.76289558410645
+          ],
+          "correct": true,
+          "iou": 0.9206230830616574,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261207_032857_417949_seq51_8530eb0d.jpg",
+          "target": "erythromycin",
+          "expected": [
+            247.17230224609375,
+            65.6757583618164,
+            399.91943359375,
+            429.2655334472656
+          ],
+          "accepted": true,
+          "box": [
+            229.87873077392578,
+            62.30722188949585,
+            390.16151428222656,
+            434.9839782714844
+          ],
+          "correct": true,
+          "iou": 0.8215572699636083,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261207_035317_891734_seq67_ba0ccc44.jpg",
+          "target": "erythromycin",
+          "expected": [
+            241.63372802734375,
+            32.38970184326172,
+            394.826904296875,
+            401.2034912109375
+          ],
+          "accepted": true,
+          "box": [
+            228.24840545654297,
+            50.480135679244995,
+            381.8118667602539,
+            421.6087532043457
+          ],
+          "correct": true,
+          "iou": 0.7642690146492325,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261207_040539_808738_seq75_d3f3ca1f.jpg",
+          "target": "erythromycin",
+          "expected": [
+            283.6710510253906,
+            68.87123107910156,
+            433.1825866699219,
+            423.61456298828125
+          ],
+          "accepted": true,
+          "box": [
+            275.8580780029297,
+            53.573230504989624,
+            418.96121978759766,
+            379.2338275909424
+          ],
+          "correct": true,
+          "iou": 0.728314953636279,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261209_081653_830677_seq31_cff3736a.jpg",
+          "target": "erythromycin",
+          "expected": [
+            254.29664611816406,
+            25.383453369140625,
+            399.9652099609375,
+            374.84906005859375
+          ],
+          "accepted": true,
+          "box": [
+            219.14495468139648,
+            48.53983283042908,
+            377.7411651611328,
+            386.9095516204834
+          ],
+          "correct": true,
+          "iou": 0.6265604716769272,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261209_090232_334893_seq47_8b75db64.jpg",
+          "target": "erythromycin",
+          "expected": [
+            239.0154571533203,
+            28.430927276611328,
+            386.7724609375,
+            377.05963134765625
+          ],
+          "accepted": true,
+          "box": [
+            202.43120193481445,
+            40.02487778663635,
+            366.96537017822266,
+            400.34271240234375
+          ],
+          "correct": true,
+          "iou": 0.6372310617520696,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261209_091205_704676_seq66_928f4127.jpg",
+          "target": "erythromycin",
+          "expected": [
+            59.24546813964844,
+            71.97237396240234,
+            222.9756622314453,
+            403.312255859375
+          ],
+          "accepted": true,
+          "box": [
+            33.68615388870239,
+            79.21394348144531,
+            195.89174270629883,
+            409.99317169189453
+          ],
+          "correct": true,
+          "iou": 0.6961394112467101,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261209_092106_144719_seq72_08763cf3.jpg",
+          "target": "erythromycin",
+          "expected": [
+            233.22337341308594,
+            55.27162170410156,
+            386.8688659667969,
+            404.67083740234375
+          ],
+          "accepted": true,
+          "box": [
+            218.72053146362305,
+            45.6002140045166,
+            381.6208267211914,
+            407.7939033508301
+          ],
+          "correct": true,
+          "iou": 0.8523029793723319,
+          "center_inside": true,
+          "target_only": null
+        }
+      ]
+    },
+    "YOLO annotations": {
+      "metrics": {
+        "items": 87,
+        "positive": 31,
+        "negative": 56,
+        "positive_center": 29,
+        "positive_iou_50": 20,
+        "absent_rejected": 54,
+        "multi": 0,
+        "multi_target_only": 0
+      },
+      "rows": [
+        {
+          "image": "photo_20261125_091142_287743_seq4_ccabe16e.jpg",
+          "target": "med_003",
+          "expected": [
+            262.7232,
+            267.87120000000004,
+            418.26240000000007,
+            479.9976
+          ],
+          "accepted": true,
+          "box": [
+            272.90876388549805,
+            238.030743598938,
+            423.4836196899414,
+            476.44898414611816
+          ],
+          "correct": true,
+          "iou": 0.7859125818935502,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_091142_287743_seq4_ccabe16e.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            283.5281181335449,
+            245.11685371398926,
+            463.6905288696289,
+            464.8763179779053
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_091142_287743_seq4_ccabe16e.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            281.40283584594727,
+            237.19861507415771,
+            502.78831481933594,
+            467.8166198730469
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_085917_101104_seq13_5e2b139b.jpg",
+          "target": "med_003",
+          "expected": [
+            309.0688,
+            60.07440000000001,
+            441.93280000000004,
+            398.94
+          ],
+          "accepted": true,
+          "box": [
+            299.8797607421875,
+            68.80331039428711,
+            467.9763412475586,
+            368.94049644470215
+          ],
+          "correct": true,
+          "iou": 0.7172502703119928,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_085917_101104_seq13_5e2b139b.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": true,
+          "box": [
+            260.73450088500977,
+            89.03326034545898,
+            422.0186996459961,
+            395.350399017334
+          ],
+          "correct": false,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_085917_101104_seq13_5e2b139b.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            291.336612701416,
+            81.87096118927002,
+            505.8350372314453,
+            405.69488525390625
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261113_170731.jpg",
+          "target": "med_003",
+          "expected": [
+            96.78399999999999,
+            146.38559999999998,
+            523.4399999999999,
+            294.12960000000004
+          ],
+          "accepted": true,
+          "box": [
+            89.03955459594727,
+            151.3650369644165,
+            513.4718322753906,
+            339.0245819091797
+          ],
+          "correct": true,
+          "iou": 0.7150342269703689,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261113_170731.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            188.3005714416504,
+            189.0261697769165,
+            575.262565612793,
+            387.5277900695801
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261113_170731.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            183.9476203918457,
+            157.49728202819824,
+            542.8813171386719,
+            371.5847682952881
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145052.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            189.40204620361328,
+            29.100446105003357,
+            554.1173553466797,
+            361.80676460266113
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145052.jpg",
+          "target": "erythromycin",
+          "expected": [
+            128.08639999999997,
+            40.596000000000004,
+            601.8848,
+            343.404
+          ],
+          "accepted": true,
+          "box": [
+            156.36046409606934,
+            49.153175354003906,
+            486.1185073852539,
+            373.34197998046875
+          ],
+          "correct": true,
+          "iou": 0.6327778891985536,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145052.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            284.03223037719727,
+            70.15778303146362,
+            547.1176147460938,
+            393.01185607910156
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180519.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            169.64767456054688,
+            61.35189771652222,
+            520.6246185302734,
+            319.6438407897949
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180519.jpg",
+          "target": "erythromycin",
+          "expected": [
+            84.9504,
+            165.1944,
+            501.0592,
+            289.82640000000004
+          ],
+          "accepted": true,
+          "box": [
+            167.97761917114258,
+            107.4467396736145,
+            475.6421661376953,
+            307.8969383239746
+          ],
+          "correct": true,
+          "iou": 0.5099927584588888,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180519.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            210.03087997436523,
+            124.90369319915771,
+            487.56397247314453,
+            345.1989269256592
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180425.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            84.61329460144043,
+            94.74707365036011,
+            522.8066253662109,
+            361.5654945373535
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180425.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            52.18057155609131,
+            170.30882835388184,
+            481.55078887939453,
+            408.0252742767334
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180425.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            181.50080000000003,
+            89.06879999999998,
+            491.52320000000003,
+            394.4736
+          ],
+          "accepted": true,
+          "box": [
+            74.80310440063477,
+            132.76199340820312,
+            519.5783615112305,
+            328.58619689941406
+          ],
+          "correct": true,
+          "iou": 0.501443704187981,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_085710_670144_seq11_65a18ff8.jpg",
+          "target": "med_003",
+          "expected": [
+            233.13600000000002,
+            167.40240000000003,
+            429.86560000000003,
+            480.0
+          ],
+          "accepted": true,
+          "box": [
+            244.29704666137695,
+            183.03932189941406,
+            417.56656646728516,
+            475.08822441101074
+          ],
+          "correct": true,
+          "iou": 0.8228532751470226,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_085710_670144_seq11_65a18ff8.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            234.01498794555664,
+            186.58963680267334,
+            426.79107666015625,
+            463.77187728881836
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_085710_670144_seq11_65a18ff8.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            273.0039596557617,
+            197.91516780853271,
+            497.38990783691406,
+            465.2168083190918
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145255.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            206.97349548339844,
+            58.73955845832825,
+            527.4461364746094,
+            253.69351387023926
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145255.jpg",
+          "target": "erythromycin",
+          "expected": [
+            222.33599999999998,
+            236.79120000000003,
+            336.65279999999996,
+            457.2024
+          ],
+          "accepted": true,
+          "box": [
+            156.56862258911133,
+            128.34850788116455,
+            444.3852996826172,
+            353.5158061981201
+          ],
+          "correct": false,
+          "iou": 0.17406182394907727,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145255.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            350.55999999999995,
+            7.0967999999999964,
+            449.2608,
+            287.2104
+          ],
+          "accepted": true,
+          "box": [
+            217.2956657409668,
+            92.56908416748047,
+            470.2638244628906,
+            302.8091812133789
+          ],
+          "correct": false,
+          "iou": 0.311768596617471,
+          "center_inside": false,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_140939_912606_seq41_d7245a33.jpg",
+          "target": "med_003",
+          "expected": [
+            197.552,
+            107.51280000000003,
+            366.47999999999996,
+            479.9976
+          ],
+          "accepted": true,
+          "box": [
+            221.79479598999023,
+            108.32229137420654,
+            371.8397903442383,
+            468.4904193878174
+          ],
+          "correct": true,
+          "iou": 0.8035182154649362,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_140939_912606_seq41_d7245a33.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            183.50275039672852,
+            117.67755031585693,
+            365.48492431640625,
+            450.0633430480957
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_140939_912606_seq41_d7245a33.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            236.05199813842773,
+            123.77185821533203,
+            471.2184143066406,
+            450.86302757263184
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090131_570878_seq15_7038bd91.jpg",
+          "target": "med_003",
+          "expected": [
+            269.7376,
+            277.01520000000005,
+            424.2528,
+            480.0
+          ],
+          "accepted": true,
+          "box": [
+            253.67813110351562,
+            253.6215877532959,
+            385.45650482177734,
+            472.49393463134766
+          ],
+          "correct": true,
+          "iou": 0.601830688731002,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090131_570878_seq15_7038bd91.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            270.30433654785156,
+            241.84910774230957,
+            440.2125549316406,
+            451.08996391296387
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090131_570878_seq15_7038bd91.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            243.62350463867188,
+            243.85737419128418,
+            479.267578125,
+            457.7802085876465
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090716_532245_seq25_91220e7f.jpg",
+          "target": "med_003",
+          "expected": [
+            213.9904,
+            147.09840000000003,
+            421.0048,
+            480.0
+          ],
+          "accepted": true,
+          "box": [
+            224.10449981689453,
+            141.63014888763428,
+            445.2670669555664,
+            477.2614574432373
+          ],
+          "correct": true,
+          "iou": 0.8320081157431949,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090716_532245_seq25_91220e7f.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            214.19654846191406,
+            172.96886444091797,
+            439.34661865234375,
+            470.6188201904297
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090716_532245_seq25_91220e7f.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            252.57259368896484,
+            188.69826793670654,
+            500.59314727783203,
+            470.10108947753906
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_144947_1.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            233.40520858764648,
+            92.65404939651489,
+            447.44102478027344,
+            359.977970123291
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_144947_1.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            235.3874969482422,
+            161.55754566192627,
+            379.23526763916016,
+            405.6072521209717
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_144947_1.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            278.02880000000005,
+            136.464,
+            358.3616,
+            378.45120000000003
+          ],
+          "accepted": true,
+          "box": [
+            284.6971321105957,
+            89.5397686958313,
+            400.0803756713867,
+            354.6005630493164
+          ],
+          "correct": false,
+          "iou": 0.4732530346444054,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180430.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            163.81628036499023,
+            95.4620361328125,
+            503.3138656616211,
+            349.9406433105469
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180430.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            136.10308647155762,
+            152.80104160308838,
+            405.45188903808594,
+            399.9007987976074
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180430.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            76.2912,
+            210.32399999999998,
+            537.7248,
+            325.6824
+          ],
+          "accepted": true,
+          "box": [
+            186.2761688232422,
+            159.5078945159912,
+            475.9974670410156,
+            357.0237350463867
+          ],
+          "correct": false,
+          "iou": 0.43386320776526843,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145242.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            148.21022987365723,
+            32.42751359939575,
+            535.9125900268555,
+            276.8039131164551
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145242.jpg",
+          "target": "erythromycin",
+          "expected": [
+            184.79039999999998,
+            89.5272,
+            267.20320000000004,
+            328.4856
+          ],
+          "accepted": true,
+          "box": [
+            88.96871566772461,
+            109.88327264785767,
+            412.6290512084961,
+            420.1130962371826
+          ],
+          "correct": false,
+          "iou": 0.17647383737497513,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145242.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            352.48960000000005,
+            97.1784,
+            456.52160000000003,
+            359.82
+          ],
+          "accepted": true,
+          "box": [
+            261.18396759033203,
+            60.31184434890747,
+            579.9813842773438,
+            359.0437889099121
+          ],
+          "correct": false,
+          "iou": 0.2858120285050857,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145026.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            254.68666076660156,
+            88.65740060806274,
+            601.1083602905273,
+            325.22586822509766
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145026.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            234.93968963623047,
+            210.40915489196777,
+            595.030517578125,
+            402.3659420013428
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145026.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            278.65920000000006,
+            164.28000000000003,
+            639.984,
+            350.7216
+          ],
+          "accepted": true,
+          "box": [
+            278.91883850097656,
+            87.43411302566528,
+            606.1429977416992,
+            274.1791820526123
+          ],
+          "correct": false,
+          "iou": 0.3887251752203713,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_074020_392445_seq36_b4d58844.jpg",
+          "target": "med_003",
+          "expected": [
+            240.19199999999998,
+            164.3448,
+            433.81759999999997,
+            479.98800000000006
+          ],
+          "accepted": true,
+          "box": [
+            248.23659896850586,
+            154.87953186035156,
+            457.7687072753906,
+            476.37648582458496
+          ],
+          "correct": true,
+          "iou": 0.8205239386622777,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_074020_392445_seq36_b4d58844.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            243.47528457641602,
+            223.4428310394287,
+            445.8241653442383,
+            472.7706527709961
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_074020_392445_seq36_b4d58844.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            284.3486213684082,
+            204.24322128295898,
+            512.8839492797852,
+            471.4735794067383
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145145.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            290.17356872558594,
+            80.42748928070068,
+            600.6380844116211,
+            321.9122886657715
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145145.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            234.02318954467773,
+            204.02729988098145,
+            585.2595901489258,
+            369.82275009155273
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145145.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            359.87519999999995,
+            156.31679999999997,
+            639.9839999999999,
+            322.9152
+          ],
+          "accepted": true,
+          "box": [
+            248.15654754638672,
+            92.83269166946411,
+            593.1588363647461,
+            250.50298690795898
+          ],
+          "correct": false,
+          "iou": 0.2778106227446342,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_144931.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            216.60930633544922,
+            70.36711692810059,
+            532.3464584350586,
+            327.6869201660156
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_144931.jpg",
+          "target": "erythromycin",
+          "expected": [
+            182.19840000000002,
+            92.58000000000001,
+            443.82400000000007,
+            190.428
+          ],
+          "accepted": true,
+          "box": [
+            189.26198959350586,
+            100.44558763504028,
+            457.6979064941406,
+            215.802583694458
+          ],
+          "correct": true,
+          "iou": 0.6805262281874928,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_144931.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            183.7460708618164,
+            120.68374156951904,
+            458.4958267211914,
+            329.71386909484863
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145101.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            209.6958351135254,
+            32.426801919937134,
+            562.4261093139648,
+            402.5981140136719
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145101.jpg",
+          "target": "erythromycin",
+          "expected": [
+            199.33759999999995,
+            186.9576,
+            519.6768,
+            327.03600000000006
+          ],
+          "accepted": true,
+          "box": [
+            187.59897232055664,
+            80.42068719863892,
+            485.56514739990234,
+            399.9979591369629
+          ],
+          "correct": false,
+          "iou": 0.40093686217054364,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145101.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            266.0804748535156,
+            79.14213180541992,
+            518.4680557250977,
+            408.9287567138672
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_141452_694797_seq45_4b02bc10.jpg",
+          "target": "med_003",
+          "expected": [
+            243.60640000000004,
+            111.57120000000002,
+            407.376,
+            479.9904
+          ],
+          "accepted": true,
+          "box": [
+            259.7156524658203,
+            125.3633451461792,
+            411.67083740234375,
+            467.6795768737793
+          ],
+          "correct": true,
+          "iou": 0.8178249144073041,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_141452_694797_seq45_4b02bc10.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            225.2603530883789,
+            129.2766809463501,
+            399.97528076171875,
+            447.0878505706787
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_141452_694797_seq45_4b02bc10.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            272.93933868408203,
+            140.00022411346436,
+            483.1178283691406,
+            447.9828643798828
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180534.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            126.23274803161621,
+            64.58734273910522,
+            542.5291061401367,
+            438.39320182800293
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180534.jpg",
+          "target": "erythromycin",
+          "expected": [
+            43.12640000000002,
+            132.7608,
+            584.8928,
+            286.2216
+          ],
+          "accepted": true,
+          "box": [
+            150.6171703338623,
+            165.82181453704834,
+            532.8116226196289,
+            440.3379249572754
+          ],
+          "correct": false,
+          "iou": 0.3239607283356772,
+          "center_inside": false,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_180534.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            229.0468978881836,
+            166.24174118041992,
+            536.6064834594727,
+            446.65411949157715
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145142.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            200.55437088012695,
+            102.49988794326782,
+            593.680305480957,
+            366.4791011810303
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145142.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            167.20430374145508,
+            152.33559608459473,
+            577.6202392578125,
+            361.2088966369629
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145142.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            200.5248,
+            87.4872,
+            640.0,
+            328.5096
+          ],
+          "accepted": true,
+          "box": [
+            193.61631393432617,
+            108.74007225036621,
+            615.0203704833984,
+            339.600305557251
+          ],
+          "correct": true,
+          "iou": 0.8124982697935292,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_165043.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            78.34785461425781,
+            48.00432801246643,
+            463.8505172729492,
+            364.475040435791
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_165043.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            65.27710437774658,
+            74.55240726470947,
+            388.4967041015625,
+            382.1734142303467
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261116_165043.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            110.36160000000002,
+            66.9384,
+            496.6144,
+            346.0632
+          ],
+          "accepted": true,
+          "box": [
+            84.07322883605957,
+            113.90416860580444,
+            452.7723693847656,
+            384.2947769165039
+          ],
+          "correct": true,
+          "iou": 0.6209878503486401,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145136.jpg",
+          "target": "med_003",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            190.41255950927734,
+            48.48819136619568,
+            440.2644729614258,
+            289.46425437927246
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145136.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            168.0843734741211,
+            83.99057149887085,
+            378.17142486572266,
+            358.5101795196533
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "IMG_20261128_145136.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": [
+            262.3904,
+            0.0023999999999890775,
+            372.6048,
+            283.93679999999995
+          ],
+          "accepted": true,
+          "box": [
+            187.85297393798828,
+            29.635133743286133,
+            415.4454803466797,
+            291.20344161987305
+          ],
+          "correct": false,
+          "iou": 0.4463227862345073,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090638_585945_seq22_b5399f4b.jpg",
+          "target": "med_003",
+          "expected": [
+            269.7248,
+            266.8608,
+            425.264,
+            480.0
+          ],
+          "accepted": true,
+          "box": [
+            239.98889923095703,
+            262.84632682800293,
+            372.15160369873047,
+            474.7350025177002
+          ],
+          "correct": true,
+          "iou": 0.5341213988505442,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090638_585945_seq22_b5399f4b.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            222.17891693115234,
+            263.78005027770996,
+            393.8450622558594,
+            457.70519256591797
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261125_090638_585945_seq22_b5399f4b.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            213.24424743652344,
+            252.1424102783203,
+            458.0485153198242,
+            464.1371440887451
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_084636_052913_seq11_11a0cab0.jpg",
+          "target": "med_003",
+          "expected": [
+            229.9552,
+            210.02880000000002,
+            438.0256,
+            480.0
+          ],
+          "accepted": true,
+          "box": [
+            243.56843948364258,
+            222.28031158447266,
+            422.9405212402344,
+            476.7263603210449
+          ],
+          "correct": true,
+          "iou": 0.8124989728872265,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_084636_052913_seq11_11a0cab0.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            260.8691215515137,
+            244.52908515930176,
+            458.59424591064453,
+            468.6836242675781
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_084636_052913_seq11_11a0cab0.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            240.8060073852539,
+            236.0590410232544,
+            492.87609100341797,
+            469.2424964904785
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_072721_139902_seq19_9b6cd811.jpg",
+          "target": "med_003",
+          "expected": [
+            198.89920000000004,
+            159.2832,
+            411.072,
+            480.0
+          ],
+          "accepted": true,
+          "box": [
+            216.00711822509766,
+            155.23404121398926,
+            401.61170959472656,
+            470.38012504577637
+          ],
+          "correct": true,
+          "iou": 0.839272104204592,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_072721_139902_seq19_9b6cd811.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            191.92434310913086,
+            177.36878871917725,
+            405.64857482910156,
+            455.5459499359131
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261126_072721_139902_seq19_9b6cd811.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            225.8499526977539,
+            183.45980644226074,
+            486.2142562866211,
+            454.2953395843506
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_122038_639614_seq7_d5ac44b1.jpg",
+          "target": "med_003",
+          "expected": [
+            258.9152,
+            57.636000000000024,
+            402.0896,
+            426.3864
+          ],
+          "accepted": true,
+          "box": [
+            269.893798828125,
+            65.27660608291626,
+            401.1756134033203,
+            372.99777030944824
+          ],
+          "correct": true,
+          "iou": 0.765180803104084,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_122038_639614_seq7_d5ac44b1.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": true,
+          "box": [
+            247.9487419128418,
+            84.5568037033081,
+            426.57806396484375,
+            405.18407821655273
+          ],
+          "correct": false,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_122038_639614_seq7_d5ac44b1.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            267.6963806152344,
+            74.04784440994263,
+            491.5951156616211,
+            417.1278476715088
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_140601_338269_seq35_e2201cb7.jpg",
+          "target": "med_003",
+          "expected": [
+            260.6144,
+            119.68559999999997,
+            425.4144,
+            479.9976
+          ],
+          "accepted": true,
+          "box": [
+            270.2510070800781,
+            82.092125415802,
+            415.7450866699219,
+            429.67984199523926
+          ],
+          "correct": true,
+          "iou": 0.6954971582330363,
+          "center_inside": true,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_140601_338269_seq35_e2201cb7.jpg",
+          "target": "erythromycin",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            231.7361831665039,
+            123.78082752227783,
+            401.873779296875,
+            430.70011138916016
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        },
+        {
+          "image": "photo_20261123_140601_338269_seq35_e2201cb7.jpg",
+          "target": "hydrocortisone_butyrate",
+          "expected": null,
+          "accepted": false,
+          "box": [
+            259.3194770812988,
+            115.01817226409912,
+            478.38512420654297,
+            418.1236267089844
+          ],
+          "correct": true,
+          "iou": null,
+          "center_inside": null,
+          "target_only": null
+        }
+      ]
+    }
+  },
+  "hover_epoch": 20,
+  "hover_center": [
+    72.68193557388847,
+    -1.4818303357116527,
+    -11.481568647983426,
+    -4.080000000000005
+  ],
+  "hover_scale": [
+    20.0,
+    25.0,
+    12.0,
+    8.0
+  ],
+  "hover_counts": {
+    "train": {
+      "near_accepted": 68,
+      "near_unconfirmed": 13
+    },
+    "val": {
+      "near_accepted": 13
+    },
+    "test": {
+      "near_unconfirmed": 1,
+      "near_accepted": 16
+    }
+  },
+  "hover_validation": [
+    {
+      "epoch": 5,
+      "score": 29.55591460186391,
+      "count": 13,
+      "mean_mm": 29.55591460186391,
+      "maximum_mm": 59.95719430319333,
+      "xyz_mae_mm": [
+        7.256548150493455,
+        25.254965273799712,
+        5.588708717091337
+      ],
+      "pitch_mae_deg": 1.3065386500725384,
+      "within_mm": {
+        "5": 1,
+        "10": 2,
+        "15": 3,
+        "20": 5
+      }
+    },
+    {
+      "epoch": 10,
+      "score": 24.276554568362634,
+      "count": 13,
+      "mean_mm": 24.276554568362634,
+      "maximum_mm": 52.297599471337534,
+      "xyz_mae_mm": [
+        4.855976899134707,
+        21.61980036044272,
+        3.023793593315415
+      ],
+      "pitch_mae_deg": 0.9259415840185607,
+      "within_mm": {
+        "5": 1,
+        "10": 4,
+        "15": 6,
+        "20": 7
+      }
+    },
+    {
+      "epoch": 15,
+      "score": 17.787016775640996,
+      "count": 13,
+      "mean_mm": 17.787016775640996,
+      "maximum_mm": 46.00879322728841,
+      "xyz_mae_mm": [
+        4.528307993756257,
+        15.587460425623153,
+        2.960556993446992
+      ],
+      "pitch_mae_deg": 1.0641455748448054,
+      "within_mm": {
+        "5": 1,
+        "10": 4,
+        "15": 6,
+        "20": 10
+      }
+    },
+    {
+      "epoch": 20,
+      "score": 13.784430190934602,
+      "count": 13,
+      "mean_mm": 13.784430190934602,
+      "maximum_mm": 46.44744047582087,
+      "xyz_mae_mm": [
+        4.324185855926155,
+        10.854279664339616,
+        2.877157054401795
+      ],
+      "pitch_mae_deg": 1.1255321111128882,
+      "within_mm": {
+        "5": 6,
+        "10": 7,
+        "15": 10,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 25,
+      "score": 14.111254857063576,
+      "count": 13,
+      "mean_mm": 14.111254857063576,
+      "maximum_mm": 46.30936444338125,
+      "xyz_mae_mm": [
+        4.7422085661985465,
+        10.95628379163255,
+        2.9163286317972372
+      ],
+      "pitch_mae_deg": 1.146103187707756,
+      "within_mm": {
+        "5": 4,
+        "10": 6,
+        "15": 9,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 30,
+      "score": 14.618753217248969,
+      "count": 13,
+      "mean_mm": 14.618753217248969,
+      "maximum_mm": 44.753338737109495,
+      "xyz_mae_mm": [
+        4.844924530295587,
+        11.618000574022147,
+        3.115079430053266
+      ],
+      "pitch_mae_deg": 1.1825951527632237,
+      "within_mm": {
+        "5": 2,
+        "10": 7,
+        "15": 9,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 35,
+      "score": 14.631389158871327,
+      "count": 13,
+      "mean_mm": 14.631389158871327,
+      "maximum_mm": 46.24380700302981,
+      "xyz_mae_mm": [
+        4.99054287700345,
+        11.283570942652998,
+        3.2521357363206027
+      ],
+      "pitch_mae_deg": 1.2684109359521187,
+      "within_mm": {
+        "5": 1,
+        "10": 7,
+        "15": 9,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 40,
+      "score": 14.728606320370288,
+      "count": 13,
+      "mean_mm": 14.728606320370288,
+      "maximum_mm": 51.734067249033444,
+      "xyz_mae_mm": [
+        4.554573835020248,
+        11.202014374634619,
+        3.233068535273613
+      ],
+      "pitch_mae_deg": 1.2426311499338938,
+      "within_mm": {
+        "5": 2,
+        "10": 7,
+        "15": 11,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 45,
+      "score": 14.870247544649523,
+      "count": 13,
+      "mean_mm": 14.870247544649523,
+      "maximum_mm": 50.4134736923411,
+      "xyz_mae_mm": [
+        4.373452123901866,
+        11.83004470343108,
+        3.056341989302117
+      ],
+      "pitch_mae_deg": 1.2339496669402545,
+      "within_mm": {
+        "5": 2,
+        "10": 7,
+        "15": 9,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 50,
+      "score": 15.507175883082157,
+      "count": 13,
+      "mean_mm": 15.507175883082157,
+      "maximum_mm": 52.57387506230237,
+      "xyz_mae_mm": [
+        4.339994274448293,
+        12.468042646125873,
+        2.6964866827286538
+      ],
+      "pitch_mae_deg": 1.184605498680707,
+      "within_mm": {
+        "5": 3,
+        "10": 6,
+        "15": 9,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 55,
+      "score": 15.044507761164484,
+      "count": 13,
+      "mean_mm": 15.044507761164484,
+      "maximum_mm": 53.982941328473174,
+      "xyz_mae_mm": [
+        4.672373225851104,
+        11.523039019737478,
+        3.1159266983776472
+      ],
+      "pitch_mae_deg": 1.2474598849736782,
+      "within_mm": {
+        "5": 2,
+        "10": 8,
+        "15": 10,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 60,
+      "score": 15.563685354935473,
+      "count": 13,
+      "mean_mm": 15.563685354935473,
+      "maximum_mm": 51.780908652430824,
+      "xyz_mae_mm": [
+        4.702662839134702,
+        12.044245399550979,
+        3.094442100791552
+      ],
+      "pitch_mae_deg": 1.2517432696085764,
+      "within_mm": {
+        "5": 2,
+        "10": 7,
+        "15": 9,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 65,
+      "score": 15.284901151830308,
+      "count": 13,
+      "mean_mm": 15.284901151830308,
+      "maximum_mm": 51.8004298202165,
+      "xyz_mae_mm": [
+        4.625967330452891,
+        11.509379921626788,
+        3.0707199578074644
+      ],
+      "pitch_mae_deg": 1.1487676384815826,
+      "within_mm": {
+        "5": 2,
+        "10": 8,
+        "15": 9,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 70,
+      "score": 14.885968392219606,
+      "count": 13,
+      "mean_mm": 14.885968392219606,
+      "maximum_mm": 55.17882248160768,
+      "xyz_mae_mm": [
+        4.6830824382276255,
+        10.969756262791158,
+        2.917807097530058
+      ],
+      "pitch_mae_deg": 1.2523615721555872,
+      "within_mm": {
+        "5": 2,
+        "10": 9,
+        "15": 10,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 75,
+      "score": 15.172519208526921,
+      "count": 13,
+      "mean_mm": 15.172519208526921,
+      "maximum_mm": 51.427933315432256,
+      "xyz_mae_mm": [
+        4.748619621519153,
+        11.8425758758483,
+        2.938042754046767
+      ],
+      "pitch_mae_deg": 1.3131421321172003,
+      "within_mm": {
+        "5": 1,
+        "10": 9,
+        "15": 9,
+        "20": 11
+      }
+    },
+    {
+      "epoch": 80,
+      "score": 15.569804303253651,
+      "count": 13,
+      "mean_mm": 15.569804303253651,
+      "maximum_mm": 53.23985251084587,
+      "xyz_mae_mm": [
+        4.661957459710406,
+        12.042480928056285,
+        3.0174828869764956
+      ],
+      "pitch_mae_deg": 1.4241496725265852,
+      "within_mm": {
+        "5": 3,
+        "10": 7,
+        "15": 9,
+        "20": 11
+      }
+    }
+  ],
+  "hover_test": {
+    "count": 16,
+    "mean_mm": 13.244043240160988,
+    "maximum_mm": 62.420612024694364,
+    "xyz_mae_mm": [
+      6.34914633097368,
+      8.280542714495587,
+      3.490564192270515
+    ],
+    "pitch_mae_deg": 1.1558827644586596,
+    "within_mm": {
+      "5": 4,
+      "10": 10,
+      "15": 13,
+      "20": 13
+    }
+  },
+  "hover_previous": {
+    "count": 16,
+    "mean_mm": 14.89874771093173,
+    "maximum_mm": 72.28688158525803,
+    "xyz_mae_mm": [
+      4.731650911999745,
+      11.608373250013853,
+      2.5842918694915245
+    ],
+    "pitch_mae_deg": 0.5917623193929678,
+    "within_mm": {
+      "5": 5,
+      "10": 11,
+      "15": 12,
+      "20": 12
+    }
+  },
+  "hover_predictions": [
+    {
+      "image": "photo_20261209_091205_704676_seq66_928f4127.jpg",
+      "expected": [
+        197.90848751137233,
+        42.611094136550065,
+        -4.258408799114753,
+        -61.91999999999999
+      ],
+      "v10": [
+        195.0774779315725,
+        9.7966729828762,
+        -2.7785770366354656,
+        -61.75585413474856
+      ],
+      "v11": [
+        201.83821310788787,
+        36.43852935501904,
+        -6.495989830725968,
+        -62.031734557151815
+      ]
+    },
+    {
+      "image": "photo_20261207_040539_808738_seq75_d3f3ca1f.jpg",
+      "expected": [
+        189.09906731181326,
+        -19.217152887244822,
+        2.85110582051935,
+        -62.159999999999975
+      ],
+      "v10": [
+        188.18162044629494,
+        -11.670279532997117,
+        4.109793345073469,
+        -61.46948958985568
+      ],
+      "v11": [
+        188.44985619690848,
+        -20.06626985030681,
+        4.870103813970813,
+        -60.970457010269165
+      ]
+    },
+    {
+      "image": "photo_20261207_035317_891734_seq67_ba0ccc44.jpg",
+      "expected": [
+        185.91630963413849,
+        -11.265641072463863,
+        9.160033805986956,
+        -60.72000000000001
+      ],
+      "v10": [
+        190.33084503656085,
+        -14.252008763175763,
+        5.099460019933448,
+        -61.41916425855143
+      ],
+      "v11": [
+        194.8031373153899,
+        -15.568568524920362,
+        4.762374958471625,
+        -60.3539768075943
+      ]
+    },
+    {
+      "image": "photo_20261207_032857_417949_seq51_8530eb0d.jpg",
+      "expected": [
+        185.9414124066725,
+        -12.82433986023336,
+        3.7094231088260883,
+        -61.67999999999998
+      ],
+      "v10": [
+        189.5658642957096,
+        -10.69423339289482,
+        5.3375359967726,
+        -61.26156995131201
+      ],
+      "v11": [
+        191.1835513543612,
+        -14.340775685620734,
+        2.9805667266565763,
+        -60.28952786445617
+      ]
+    },
+    {
+      "image": "photo_20261207_032437_074580_seq40_4869a9a1.jpg",
+      "expected": [
+        182.3030094087082,
+        -13.543054387000614,
+        4.6035545256933945,
+        -61.44
+      ],
+      "v10": [
+        190.17328146854462,
+        -9.52001114577007,
+        4.309983318371013,
+        -61.49954072562189
+      ],
+      "v11": [
+        194.8925840274016,
+        -15.945532497541398,
+        -0.3998782357318218,
+        -60.834698579311365
+      ]
+    },
+    {
+      "image": "photo_20261207_031421_371573_seq34_1258d037.jpg",
+      "expected": [
+        184.16914711529304,
+        -13.574324750672712,
+        6.883625069623344,
+        -60.96
+      ],
+      "v10": [
+        187.7891347581067,
+        -7.904268639836513,
+        4.729621173324786,
+        -61.6667017325948
+      ],
+      "v11": [
+        191.5971020224277,
+        -13.989113213148162,
+        3.890221086534231,
+        -61.275204482078536
+      ]
+    },
+    {
+      "image": "photo_20261207_022449_202817_seq2_340ace3b.jpg",
+      "expected": [
+        192.90621228800646,
+        -29.178356358923836,
+        3.566971813995373,
+        -61.19999999999998
+      ],
+      "v10": [
+        194.47591668727526,
+        -19.58899762006308,
+        5.186918705869476,
+        -59.55056143183543
+      ],
+      "v11": [
+        198.7086610075647,
+        -34.88525921574282,
+        2.0290308213257084,
+        -57.60960240840911
+      ]
+    },
+    {
+      "image": "photo_20261204_023140_261704_seq14_eca334c8.jpg",
+      "expected": [
+        189.87814671640936,
+        11.813429086205185,
+        5.745908191631765,
+        -60.96
+      ],
+      "v10": [
+        187.52143721265372,
+        -23.756543730327685,
+        2.1158741671962025,
+        -61.331359109952864
+      ],
+      "v11": [
+        196.38281236290385,
+        -17.395419803494683,
+        0.7268968494292309,
+        -59.19710348129272
+      ]
+    },
+    {
+      "image": "photo_20261202_071809_915969_seq26_138af2cc.jpg",
+      "expected": [
+        197.23058916775693,
+        28.645626831875816,
+        0.3670312035267048,
+        -61.44
+      ],
+      "v10": [
+        189.57610876188932,
+        -43.23481959705764,
+        0.42703299127305794,
+        -61.54789655623614
+      ],
+      "v11": [
+        191.27272460288623,
+        -33.48663081411099,
+        1.0144994859862422,
+        -61.68653994083405
+      ]
+    },
+    {
+      "image": "photo_20261129_085622_900131_seq93_f48c2487.jpg",
+      "expected": [
+        188.62389654052706,
+        -44.18229458734133,
+        1.0800974059748736,
+        -62.160000000000004
+      ],
+      "v10": [
+        185.33176157113834,
+        -44.092493257991805,
+        3.2961171995518077,
+        -62.074851151394874
+      ],
+      "v11": [
+        181.619936839346,
+        -43.100233593889364,
+        6.216390062666928,
+        -62.025959515571586
+      ]
+    },
+    {
+      "image": "photo_20261126_084528_666501_seq6_415d4a14.jpg",
+      "expected": [
+        195.53916431128852,
+        -47.976969798481015,
+        2.8244683865011764,
+        -58.79999999999998
+      ],
+      "v10": [
+        191.13353111780566,
+        -45.42422696194537,
+        1.2169515737998102,
+        -61.64052355245347
+      ],
+      "v11": [
+        194.44442552029093,
+        -44.90847401700034,
+        -2.3153255709354745,
+        -61.89796043872833
+      ]
+    },
+    {
+      "image": "photo_20261125_090059_401576_seq14_bf0d173b.jpg",
+      "expected": [
+        197.01082153079298,
+        -24.566214396602575,
+        -1.1978522012410449,
+        -61.67999999999999
+      ],
+      "v10": [
+        197.99268538387668,
+        -26.507808718597467,
+        1.3915352856066425,
+        -60.668395997039866
+      ],
+      "v11": [
+        196.981801404394,
+        -26.91662758710733,
+        -1.054636630329366,
+        -60.13936157226562
+      ]
+    },
+    {
+      "image": "photo_20261123_121849_782887_seq4_6492f416.jpg",
+      "expected": [
+        179.29994091815644,
+        -14.99734104928341,
+        10.214997196754418,
+        -60.480000000000004
+      ],
+      "v10": [
+        196.6068172082771,
+        -14.628778300400878,
+        -2.3304008907978266,
+        -60.56921965618149
+      ],
+      "v11": [
+        203.50079008866234,
+        -19.35114035597344,
+        -3.7666512710026083,
+        -57.885286626815784
+      ]
+    },
+    {
+      "image": "photo_20261117_092331_008042_seq129_abf78c6e.jpg",
+      "expected": [
+        154.765119536266,
+        -32.118273446509654,
+        7.260791991774976,
+        -63.35999999999998
+      ],
+      "v10": [
+        163.72235296322546,
+        -27.631941695032328,
+        2.8339649263147555,
+        -63.47783009613025
+      ],
+      "v11": [
+        156.5374942261511,
+        -32.729553671996264,
+        4.806099640854487,
+        -63.8902297282219
+      ]
+    },
+    {
+      "image": "photo_20261112_083542_538409_seq25_e6866719.jpg",
+      "expected": [
+        223.91158919678674,
+        -13.301512291685125,
+        -13.128838967060915,
+        -57.6
+      ],
+      "v10": [
+        221.56935099929024,
+        -12.06881192981454,
+        -11.670464352997946,
+        -57.95277076461163
+      ],
+      "v11": [
+        226.06013566953362,
+        -14.692112092812831,
+        -11.393841301218085,
+        -56.73067596435547
+      ]
+    },
+    {
+      "image": "photo_20261111_133736_434239_seq63_74a4e8e0.jpg",
+      "expected": [
+        200.66127200982362,
+        -12.16824338219595,
+        -8.2702088927154,
+        -61.67999999999998
+      ],
+      "v10": [
+        204.22310892296792,
+        -9.31665073445063,
+        -7.949826609762817,
+        -61.57608708585998
+      ],
+      "v11": [
+        209.00771255657506,
+        -5.242530236967067,
+        -10.944243682889322,
+        -61.53089508533477
+      ]
+    }
+  ],
+  "hover_additional_test": [
+    {
+      "image": "photo_20261209_092106_144719_seq72_08763cf3.jpg",
+      "near_accepted": false,
+      "reference": [
+        196.16177896791666,
+        -7.201222523327663,
+        6.241740078602589,
+        -59.76
+      ],
+      "predicted": [
+        197.94572068981694,
+        -5.177174834330273,
+        -0.021148252548044866,
+        -62.22502030372618
+      ]
+    }
+  ],
+  "for_motion": false
+}

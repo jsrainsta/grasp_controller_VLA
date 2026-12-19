@@ -1,0 +1,23 @@
+{
+  "action": {
+    "prompt_prefix": "Predict the next gripper movement.",
+    "units": [
+      "cm",
+      "cm",
+      "cm"
+    ]
+  },
+  "position": {
+    "prompt_prefix": "Estimate the target box position and the gripper height.",
+    "multiply_output_by": [
+      100.0,
+      100.0,
+      50.0
+    ],
+    "units": [
+      "px",
+      "px",
+      "mm"
+    ]
+  }
+}
